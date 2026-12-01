@@ -220,7 +220,7 @@
   ],
   "premier_vu": "2026-11-15",
   "vu_le": "2026-12-01",
-  "active": false,
+  "active": true,
   "historique": [
    {
     "date": "2026-11-15",
@@ -4036,7 +4036,7 @@
   "piscine": null,
   "jardin": true,
   "publication": "1970-01-01T00:00:00.000Z",
-  "baisse_signalee": true,
+  "baisse_signalee": false,
   "lat": 47.828717987811125,
   "lon": 1.9279442585657522,
   "bbox": [
@@ -4047,7 +4047,7 @@
   ],
   "premier_vu": "2026-11-15",
   "vu_le": "2026-12-01",
-  "active": false,
+  "active": true,
   "historique": [
    {
     "date": "2026-11-15",
@@ -5264,7 +5264,7 @@
   "piscine": false,
   "jardin": true,
   "publication": "1970-01-01T00:00:00.000Z",
-  "baisse_signalee": true,
+  "baisse_signalee": false,
   "lat": 47.828717987811125,
   "lon": 1.9279442585657522,
   "bbox": [
@@ -5275,7 +5275,7 @@
   ],
   "premier_vu": "2026-11-15",
   "vu_le": "2026-12-01",
-  "active": false,
+  "active": true,
   "historique": [
    {
     "date": "2026-11-15",
@@ -7145,12 +7145,12 @@
   "annee": null,
   "description": "DEVENEZ PROPRIÉTAIRE À ORLÉANS : MAISON OU APPARTEMENTS NEUFS AVEC TOIT-TERRASSE OU JARDIN PRIVATIFAu sud d'Orléans, dans le quartier calme et verdoyant du Jardin du Val Ouest, Sully Immobilier et la SEMDO vous présentent Confidences, une résidence à taille humaine pensée pour votre bien-être. La perle rare encore disponible : devenez propriétaire d'un superbe appartement sur le toit avec une terrasse à coupé le souffle! Une architecture tournée vers la lumière : de larges baies vitrées baignent chaque pièce de lumière naturelle et offrent des espaces de vie agréables à vivre au quotidien. De beaux espaces extérieurs : jardins privatifs exposés plein sud ou toits-terrasses : profitez de votre propre coin de verdure ou de ciel pour vous détendre en famille ou recevoir vos amis. Un quotidien simplifié : écoles, commerces et transports se trouvent à proximité immédiate. Maison 4 piècesAppartements du studio au 4 pièces, trouvez le logement qui correspond à votre projet. Des solutions pour financer votre achat :Prêt à taux zéro (PTZ) : financez jusqu'à 50 % de votre résidence principale sans intérêts*. Dispositif Jeanbrun : investissez dans l'immobilier locatif neuf tout en réduisant vos impôts*. Ne laissez pas passer cette occasion de vivre dans un cadre paisible, pratique et idéal pour toute la famille. Contactez-nous dès aujourd'hui pour une simulation personnalisée et gratuite. *Sous conditions d'éligibilité, notamment de ressources. Renseignez-vous auprès de nos conseillers.",
   "photos": [
-   "https://gestion-flux.click-call.com/flux/sully/3a3e13477e95384c1eb045c76c1a7ae6/0e0033e1ea76609a2fea5cb4686ad117.jpg",
-   "https://gestion-flux.click-call.com/flux/sully/3a3e13477e95384c1eb045c76c1a7ae6/0ce921b28f612d6d498a705a118388ae.jpg",
-   "https://gestion-flux.click-call.com/flux/sully/3a3e13477e95384c1eb045c76c1a7ae6/c7830a0616fa70dd83823f62661b458d.jpg",
-   "https://gestion-flux.click-call.com/flux/sully/3a3e13477e95384c1eb045c76c1a7ae6/1692f16a66d4920d19ecb94966b44fb7.jpg",
-   "https://gestion-flux.click-call.com/flux/sully/3a3e13477e95384c1eb045c76c1a7ae6/0f6aa2b3091176790afb665383a9a295.jpg",
-   "https://gestion-flux.click-call.com/flux/sully/3a3e13477e95384c1eb045c76c1a7ae6/78c1425ebcfc10e308f9bdc27a348df1.jpg"
+   "https://gestion-flux.click-call.com/flux/sully/c3fd696327b3f50cb953629388031ed2/0e0033e1ea76609a2fea5cb4686ad117.jpg",
+   "https://gestion-flux.click-call.com/flux/sully/c3fd696327b3f50cb953629388031ed2/0ce921b28f612d6d498a705a118388ae.jpg",
+   "https://gestion-flux.click-call.com/flux/sully/c3fd696327b3f50cb953629388031ed2/c7830a0616fa70dd83823f62661b458d.jpg",
+   "https://gestion-flux.click-call.com/flux/sully/c3fd696327b3f50cb953629388031ed2/1692f16a66d4920d19ecb94966b44fb7.jpg",
+   "https://gestion-flux.click-call.com/flux/sully/c3fd696327b3f50cb953629388031ed2/0f6aa2b3091176790afb665383a9a295.jpg",
+   "https://gestion-flux.click-call.com/flux/sully/c3fd696327b3f50cb953629388031ed2/78c1425ebcfc10e308f9bdc27a348df1.jpg"
   ],
   "vendeur": "developer",
   "type_annonce": "buy",
@@ -7456,7 +7456,7 @@
   ],
   "premier_vu": "2026-11-15",
   "vu_le": "2026-12-01",
-  "active": false,
+  "active": true,
   "historique": [
    {
     "date": "2026-11-15",
@@ -14355,7 +14355,7 @@
   ],
   "premier_vu": "2026-11-15",
   "vu_le": "2026-12-01",
-  "active": false,
+  "active": true,
   "historique": [
    {
     "date": "2026-11-15",
@@ -20407,6 +20407,62 @@
    {
     "date": "2026-12-01",
     "prix": 349650
+   }
+  ]
+ },
+ "bienici:hektor-espaceimmobilier45110-85010": {
+  "source": "bienici",
+  "url": "https://www.bienici.com/annonce/hektor-espaceimmobilier45110-85010",
+  "titre": "Fermette rénovée d'environ 115 m2 avec 1 478 m2 de terrain à",
+  "ville": "Vitry-aux-Loges",
+  "cp": "45530",
+  "prix": 218000,
+  "surface": 115,
+  "terrain": 1478,
+  "pieces": 4,
+  "chambres": 3,
+  "dpe": "D",
+  "dpe_valeur": 249,
+  "annee": 1900,
+  "description": "Votre agence Espace Immobilier vous présente une maison ancienne rénovée d'environ 115 m2 comprenant, au rez-de-chaussée, un spacieux séjour salon traversant avec un poêle à bois, une cuisine aménagée et équipée, un agréable patio, une salle d'eau avec WC et un débarras.<br> À l'étage, un palier, une salle de bains avec WC, deux belles chambres et un débarras au deuxième étage.<br> La maison comprend une dépendance avec une chaufferie et une pièce chauffée et isolée pouvant être utilisée comme une chambre, avec un grenier.<br> Deux abris fermés complètent ce bien, ainsi q'un portail motorisé et un arrosage automatique relié au puits.<br> Les atouts de cette maison : pompe à chaleur récente, toiture en bon état, charme de l'ancien, panneaux photovoltaïques.<br>  <br>",
+  "photos": [
+   "https://espimmoloiret.staticlbi.com/original/images/biens/1/4b225e17753771ceb92a36b2eb6d031e/photo_4feeed04196b90c1683321613e7ee3ed.png",
+   "https://espimmoloiret.staticlbi.com/original/images/biens/1/4b225e17753771ceb92a36b2eb6d031e/photo_6a2006967c449b59a955667d0176c14d.png",
+   "https://espimmoloiret.staticlbi.com/original/images/biens/1/4b225e17753771ceb92a36b2eb6d031e/photo_23bd5ec4cb115b712434356aa9f275b8.png",
+   "https://espimmoloiret.staticlbi.com/original/images/biens/1/4b225e17753771ceb92a36b2eb6d031e/photo_43a8cceaff58ede1786ef7283c6c0f7e.png",
+   "https://espimmoloiret.staticlbi.com/original/images/biens/1/4b225e17753771ceb92a36b2eb6d031e/photo_691acbcdeacf4472c77bd869e759d476.png",
+   "https://espimmoloiret.staticlbi.com/original/images/biens/1/4b225e17753771ceb92a36b2eb6d031e/photo_51f4c591932605ba76939358ccea394a.png",
+   "https://espimmoloiret.staticlbi.com/original/images/biens/1/4b225e17753771ceb92a36b2eb6d031e/photo_83f241cee375ae7a542a00032c17f3f0.png",
+   "https://espimmoloiret.staticlbi.com/original/images/biens/1/4b225e17753771ceb92a36b2eb6d031e/photo_3330c47c3eed356cd2d8490182344cf7.png"
+  ],
+  "vendeur": "agency",
+  "type_annonce": "buy",
+  "neuf": false,
+  "garage": false,
+  "piscine": false,
+  "jardin": true,
+  "cave": null,
+  "cheminee": null,
+  "terrasse": null,
+  "publication": "2026-12-01T16:40:08.141Z",
+  "baisse_signalee": false,
+  "lat": 47.93305105757973,
+  "lon": 2.276135429322842,
+  "bbox": [
+   2.2627260430794545,
+   47.92406738189826,
+   2.28954481556623,
+   47.9420347332612
+  ],
+  "flou": "disk",
+  "flou_rayon": 1000,
+  "premier_vu": "2026-12-01",
+  "vu_le": "2026-12-01",
+  "active": true,
+  "historique": [
+   {
+    "date": "2026-12-01",
+    "prix": 218000
    }
   ]
  }
