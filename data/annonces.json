@@ -10109,7 +10109,7 @@
   "piscine": false,
   "jardin": true,
   "publication": "1970-01-01T00:00:00.000Z",
-  "baisse_signalee": true,
+  "baisse_signalee": false,
   "lat": 47.930705824517055,
   "lon": 1.894916650102988,
   "bbox": [
@@ -21883,7 +21883,7 @@
  "pap:464300968": {
   "source": "pap",
   "url": "https://www.pap.fr/annonces/-r464300968",
-  "titre": "Vente maison Darvoy (45150) 123 m²",
+  "titre": "Vente maison Darvoy 123 m²",
   "ville": "Darvoy",
   "cp": "45150",
   "prix": 310000,
@@ -21894,7 +21894,7 @@
   "dpe": null,
   "dpe_valeur": null,
   "annee": null,
-  "description": "Vente maison, Darvoy (45150), 5 pièces, 123 m², 310.000 EUR",
+  "description": "Vente maison, Darvoy (45150), 5 pièces, 123 m², 310.000 EUR (alerte PAP, moins cher à 6 km)",
   "photos": [],
   "vendeur": "particulier",
   "type_annonce": "buy",
