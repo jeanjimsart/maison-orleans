@@ -3766,7 +3766,7 @@
   ],
   "premier_vu": "2026-11-15",
   "vu_le": "2026-12-05",
-  "active": true,
+  "active": false,
   "historique": [
    {
     "date": "2026-11-15",
@@ -5705,8 +5705,8 @@
    47.83382227088305
   ],
   "premier_vu": "2026-11-15",
-  "vu_le": "2026-12-04",
-  "active": false,
+  "vu_le": "2026-12-05",
+  "active": true,
   "historique": [
    {
     "date": "2026-11-15",
@@ -10513,9 +10513,9 @@
   "annee": 1900,
   "description": "iad France - Nicolas LAZARENO vous propose: Exclusivité - Maison 'COUP DE COEUR' en plein centre de FAY-AUX-LOGES.<br>Pour les amoureux de la pierre et du charme des vieilles bâtisses, venez découvrir cette superbe maison de bourg implantée sur une parcelle de plus de 1300m² avec son magnifique jardin paysagé situé en lisière du canal d'Orléans.<br>Dès votre arrivée, vous serez séduits par cette entrée cochère menant sur une belle cour intérieure et nous plongeant dans l'histoire et l'authenticité de cette propriété qui se compose d'une maison d'habitation principale de 140m² habitables et d'une grande grange/maisonnette indépendante faisant office de garage/dépendance.<br>En intérieur, la maison dévoile des pièces de vie agréables qui mêlent harmonieusement le côté atypique de l'ancien à des aménagements plus récents. Ceci permet d'accueillir immédiatement et confortablement une famille avec beaucoup de fonctionnalité au quotidien.<br>Au rez de chaussée : Le salon/séjour d'environ 40m² avec son parquet massif et sa belle cheminée en marbre, une cuisine aménagée équipée avec son plafond en poutres apparentes et son puits de lumière, une grande salle à manger/véranda pour les repas en famille, des Wc séparés et une jolie chambre avec sa salle d'eau privative en parfait état...<br>Pour le côté pratique, on retrouve également au rez de chaussée un cellier avec buanderie/chaufferie et depuis la cuisine l'accès à une sublime cave voutée. Vous pourrez conserver au frais et en toutes saisons vos provisions et vos meilleurs millésimes...<br>A l'étage : Le couloir orné de ses tomettes d'origine distribue des Wc séparés, une spacieuse salle de bains, 2 autres chambres de superficies généreuses ainsi qu'une pièce bureau/dressing. La maison dispose aussi d'un grenier au 2eme étage...<br>En extérieur, le jardin arrière est idyllique et parsemé de beaux arbres dont plusieurs fruitiers.<br>Côté cour, vous profiterez de la terrasse abritée d'une pergola bioclimatique et entourée de belles plantes méditerranéennes (Yucca, olivier,...).<br>Attenant à la maison vous trouverez aussi un local/atelier pour bricoler et entreposer les outils de jardin.<br>La  Grange/dépendance toute en pierres amène un bel espace utile supplémentaire et énormément de cachet à l'ensemble. On y retrouve 50m² au sol accessibles depuis une porte de garage motorisée et de qualité. Ce bâtiment est de conception impressionnante avec une cave voutée totale en son dessous et une partie haute/Grenier éventuellement exploitable au dessus... Un fort potentiel qui peut laisser libre court à tous vos projets...<br>Côté prestations :<br>- De bonnes menuiseries sur l'ensemble avec double vitrage et des volets motorisés<br>- Des toitures saines et refaites récemment<br>- Fibre optique installée<br>- Tableau électrique refait à neuf<br>- Un chauffage central au gaz pour une chaleur douce et plus de confort<br>- De beaux volumes intérieurs et extérieurs<br>En proche périphérie d'Orléans, FAY-AUX-LOGES est une commune dynamique, en plein développement et offrant un cadre de vie idéal pour vous et votre famille. Toutes les commodités nécessaires à la vie quotidienne se trouvent sur la commune et vous apprécierez l'environnement serein et paisible aux bords du Canal d'Orléans... <br>Cette maison est un bien rare et de qualité qui saura indéniablement vous séduire j'en suis certain!<br>Contactez moi vite pour organiser une visite...<br>Honoraires d'agence à la charge du vendeur.<br>La présentation d'une pièce d'identité en cours de validité sera demandée à la visite, conformément à l'article L.561-5 du Code monétaire et financier. Les informations sur les risques auxquels ce bien est exposé, y compris l'obligation légale de débroussaillement, sont disponibles sur le site Géorisques : http://www.georisques.gouv.fr.<br>La présente annonce immobilière a été rédigée sous la responsabilité éditoriale de M Nicolas LAZARENO mandataire indépendant en immobilier (sans détention de fonds), agent commercial de la SAS I@D France immatriculé au RSAC de ORLEANS sous le numéro 834752297, titulaire de la carte de démarchage immobilier pour le compte de la société I@D France SAS.",
   "photos": [
+   "https://images.playiad.com/property/broadcast/2026/06/12/019ebc6cca634dd65e8ea4315b0ff9c5.jpg",
    "https://images.playiad.com/property/broadcast/2026/06/12/019ebc6cce59017b3618cc8a19b642a8.jpg",
    "https://images.playiad.com/property/broadcast/2026/06/12/019ebc6cce6673b492966e1060c63a04.jpg",
-   "https://images.playiad.com/property/broadcast/2026/06/12/019ebc6cca634dd65e8ea4315b0ff9c5.jpg",
    "https://images.playiad.com/property/broadcast/2026/06/12/019ebc6ccaa8424c61f5406ab6bc94b5.jpg",
    "https://images.playiad.com/property/broadcast/2026/06/12/019ebc6ccd510074d791554955e7fb2d.jpg",
    "https://images.playiad.com/property/broadcast/2026/06/12/019ebc6cc84b341bd27e63bfc7116b06.jpg",
@@ -21883,7 +21883,7 @@
  "pap:464300968": {
   "source": "pap",
   "url": "https://www.pap.fr/annonces/-r464300968",
-  "titre": "Vente maison Darvoy 123 m²",
+  "titre": "Vente maison Darvoy (45150) 123 m²",
   "ville": "Darvoy",
   "cp": "45150",
   "prix": 310000,
@@ -21894,7 +21894,7 @@
   "dpe": null,
   "dpe_valeur": null,
   "annee": null,
-  "description": "Vente maison, Darvoy (45150), 5 pièces, 123 m², 310.000 EUR (alerte PAP, moins cher à 6 km)",
+  "description": "Vente maison 5 pièces, Darvoy (45150), 123 m², 310.000 EUR (alerte PAP)",
   "photos": [],
   "vendeur": "particulier",
   "type_annonce": "buy",
@@ -21915,6 +21915,65 @@
    {
     "date": "2026-12-05",
     "prix": 310000
+   }
+  ]
+ },
+ "bienici:apimo-87597865": {
+  "source": "bienici",
+  "url": "https://www.bienici.com/annonce/apimo-87597865",
+  "titre": "",
+  "ville": "Orléans",
+  "cp": "45100",
+  "prix": 223750,
+  "surface": 100.38,
+  "terrain": 282,
+  "pieces": 5,
+  "chambres": 3,
+  "dpe": "C",
+  "dpe_valeur": 76,
+  "annee": null,
+  "description": "Située dans un quartier résidentiel calme au sud d'Orléans, cette maison de 2017, d'environ 100 m² habitables offre un cadre de vie agréable et une distribution idéale pour une vie de famille.\n\nDès l'entrée, vous découvrirez au rez-de-chaussée une belle pièce de vie de plus de 35 m², composée d'un séjour lumineux et d'une cuisine ouverte aménagée, créant un espace convivial et fonctionnel. Un WC indépendant complète ce niveau. Vous bénéficierez également d'un accès direct au garage depuis la maison.\n\nÀ l'étage, le palier distribue trois chambres, une salle de bains ainsi qu'un second WC indépendant.\n\nÀ l'extérieur, vous apprécierez le jardin entièrement clos de 282 m², à l'abri des regards, offrant un cadre idéal pour profiter des journées ensoleillées et partager des moments en famille ou entre amis.\n\nUn garage permettant de stationner un véhicule ainsi qu'une place de parking privative viennent compléter les prestations de cette maison.\n\nCôté confort, le logement dispose d'un chauffage individuel au gaz et de menuiseries en double vitrage.\n\nSon emplacement constitue également un véritable atout : implantée dans un secteur pavillonnaire recherché pour son calme, la maison se trouve à proximité des commerces, des écoles et des services de proximité. Les écoles Henri-Poincaré et René-Guy-Cadou ainsi qu'un arrêt de bus sont accessibles facilement. Les transports en commun permettent de rejoindre le centre d'Orléans et les différents pôles de la métropole, tandis que les principaux axes routiers facilitent les déplacements quotidiens.\n\nUne maison fonctionnelle et agréable à vivre, réunissant espace, extérieur privatif et proximité des commodités.",
+  "photos": [
+   "https://media.apimo.pro/cache/82b8ecd2f36e368347cd0f63bd57c23f_294855139b_1920-original.jpg",
+   "https://media.apimo.pro/cache/dc30e5f157081132f93cc808a83a3107_7e1f8b9084_1920-original.jpg",
+   "https://media.apimo.pro/cache/9a5817a2be7fd884f48ba633f81dbfdd_bfeae93db9_1920-original.jpg",
+   "https://media.apimo.pro/cache/db1022e45e14568ef7cc361621485b32_8045b4d1ee_1920-original.jpg",
+   "https://media.apimo.pro/cache/888edc0790436de06d599281d06dcd53_d88fbee163_1920-original.jpg",
+   "https://media.apimo.pro/cache/678da21cb01c469d63539dcb0ae6ba95_9c85bf5bf3_1920-original.jpg",
+   "https://media.apimo.pro/cache/66498708bdcaaa5393063a39fa388b89_e8489d490c_1920-original.jpg",
+   "https://media.apimo.pro/cache/e72b3e2bbbe1a563dc7970ff998630cf_4ebbf34e0f_1920-original.jpg",
+   "https://media.apimo.pro/cache/5ad205740e91a488f067c04dfbf054d6_3716811a31_1920-original.jpg",
+   "https://media.apimo.pro/cache/de6b3695ad93a2d88e6130f7e0be23db_cacba4c75a_1920-original.jpg",
+   "https://media.apimo.pro/cache/bff2254a77ec5d6c45758c91a9bf7745_76dec1f362_1920-original.jpg"
+  ],
+  "vendeur": "agency",
+  "type_annonce": "buy",
+  "neuf": false,
+  "garage": false,
+  "piscine": null,
+  "jardin": true,
+  "cave": null,
+  "cheminee": null,
+  "terrasse": null,
+  "publication": "2026-12-05T13:37:49.072Z",
+  "baisse_signalee": false,
+  "lat": 47.82092127188351,
+  "lon": 1.9402169687670758,
+  "bbox": [
+   1.9395480343047027,
+   47.82047211293676,
+   1.940885903229449,
+   47.821370430830264
+  ],
+  "flou": "disk",
+  "flou_rayon": 50,
+  "premier_vu": "2026-12-05",
+  "vu_le": "2026-12-05",
+  "active": true,
+  "historique": [
+   {
+    "date": "2026-12-05",
+    "prix": 223750
    }
   ]
  }
