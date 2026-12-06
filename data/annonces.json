@@ -462,7 +462,7 @@
   ],
   "premier_vu": "2026-11-15",
   "vu_le": "2026-12-06",
-  "active": true,
+  "active": false,
   "historique": [
    {
     "date": "2026-11-15",
@@ -5589,7 +5589,7 @@
   ],
   "premier_vu": "2026-11-15",
   "vu_le": "2026-12-06",
-  "active": true,
+  "active": false,
   "historique": [
    {
     "date": "2026-11-15",
@@ -5706,7 +5706,7 @@
   ],
   "premier_vu": "2026-11-15",
   "vu_le": "2026-12-06",
-  "active": true,
+  "active": false,
   "historique": [
    {
     "date": "2026-11-15",
@@ -12677,8 +12677,8 @@
    47.87364724343512
   ],
   "premier_vu": "2026-11-15",
-  "vu_le": "2026-12-05",
-  "active": false,
+  "vu_le": "2026-12-06",
+  "active": true,
   "historique": [
    {
     "date": "2026-11-15",
@@ -21586,17 +21586,17 @@
   "titre": "Exclusivité - Maison de ville dans l'hypercentre  de Chateauneuf  sur Loire avec garage et  terrain de 500 m² environ",
   "ville": "Châteauneuf-sur-Loire",
   "cp": "45110",
-  "prix": 240450,
-  "surface": 157,
-  "terrain": 507,
+  "prix": 239925,
+  "surface": 170,
+  "terrain": 504,
   "pieces": 5,
   "chambres": 4,
   "dpe": "D",
   "dpe_valeur": 201,
   "annee": 1945,
-  "description": "Delphine VENON vous présente en exclusivité à Châteauneuf sur Loire  en coeur de ville à 2 pas des écoles et  de la halle,  une maison comprenant au rez de chaussée :  Séjour / salon avec cheminée, cuisine aménagée , chambre, bureau, salle de bains + douche, wc -  A l'étage : palier,  2 chambres, bureau, salle de jeux, salle d'eau et wc. Garage attenant  et cave buanderie, chaufferie,  serre  et atelier Terrain de 500 m² environ - Double vitrage, pvc et chauffage central gaz de ville - Budget : 240 450  euros Honoraires inclus 5 % TTC charge acquéreur soit   229 000  euros hors honoraires\nPour visiter et obtenir plus de renseignements, contactez Delphine VENON au <span class=\"importDescriptionDecorator\" data-type=\"phone\">06.11.73.16.67</span> -  Mandat n°450939. Achat, vente, estimation, valorisation immobilière, contactez Delphine VENON votre Conseiller Immobilier à Châteauneuf sur Loire - ESTIMATION GRATUITE\nCette présente annonce a été rédigée sous la responsabilité éditoriale de Delphine VENON,  conseiller immobilier indépendant à Châteauneuf sur Loire sous portage salarial agissant auprès de la SAS PROPRIETES PRIVEES, Réseau national immobilier, au capital de 40000  euros, 44 ALLÉE DES CINQ CONTINENTS - ZAC LE CHÊNE FERRÉ, 44120 VERTOU, RCS Nantes n° 487 624 777 00040, Carte professionnelle T et G n° CPI 4401 2016 000 010 388 CCI Nantes-Saint Nazaire. Garantie GALIAN - 89 rue de la Boétie, 75008 Paris - Le professionnel garantit et sécurise votre projet immobilier (5.00 % honoraires TTC à la charge de l'acquéreur.)\nLes informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : www.georisques.gouv.fr",
+  "description": "Delphine VENON vous présente en exclusivité à Châteauneuf sur Loire  en coeur de ville à 2 pas des écoles et  de la halle,  une maison comprenant au rez de chaussée :  Séjour / salon avec cheminée, cuisine aménagée , chambre, bureau, salle de bains + douche, wc -  A l'étage : palier,  2 chambres, bureau, salle de jeux, salle d'eau et wc. Garage attenant  et cave buanderie, chaufferie,  serre  et atelier Terrain de 500 m² environ - Double vitrage, pvc et chauffage central gaz de ville - Budget : 239 925  euros Honoraires inclus 5 % TTC charge acquéreur soit   228 500  euros hors honoraires\nPour visiter et obtenir plus de renseignements, contactez Delphine VENON au <span class=\"importDescriptionDecorator\" data-type=\"phone\">06.11.73.16.67</span> -  Mandat n°450939. Achat, vente, estimation, valorisation immobilière, contactez Delphine VENON votre Conseiller Immobilier à Châteauneuf sur Loire - ESTIMATION GRATUITE\nCette présente annonce a été rédigée sous la responsabilité éditoriale de Delphine VENON,  conseiller immobilier indépendant à Châteauneuf sur Loire sous portage salarial agissant auprès de la SAS PROPRIETES PRIVEES, Réseau national immobilier, au capital de 40000  euros, 44 ALLÉE DES CINQ CONTINENTS - ZAC LE CHÊNE FERRÉ, 44120 VERTOU, RCS Nantes n° 487 624 777 00040, Carte professionnelle T et G n° CPI 4401 2016 000 010 388 CCI Nantes-Saint Nazaire. Garantie GALIAN - 89 rue de la Boétie, 75008 Paris - Le professionnel garantit et sécurise votre projet immobilier (5.00 % honoraires TTC à la charge de l'acquéreur.)\nLes informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : www.georisques.gouv.fr",
   "photos": [
-   "https://photos.ubiflow.net/440414/564958754/photos/1.jpg?INSOON_EB_5512801818_20261204160054",
+   "https://photos.ubiflow.net/440414/564958754/photos/1.jpg?INSOON_EB_5512801818_20261206151445",
    "https://photos.ubiflow.net/440414/564958754/photos/2.jpg?INSOON_EB_5512801818_20261204160054",
    "https://photos.ubiflow.net/440414/564958754/photos/3.jpg?INSOON_EB_5512801818_20261204160054",
    "https://photos.ubiflow.net/440414/564958754/photos/4.jpg?INSOON_EB_5512801818_20261204160054",
@@ -21637,6 +21637,10 @@
    {
     "date": "2026-12-04",
     "prix": 240450
+   },
+   {
+    "date": "2026-12-06",
+    "prix": 239925
    }
   ]
  },
@@ -22176,7 +22180,7 @@
  "pap:464601913": {
   "source": "pap",
   "url": "https://www.pap.fr/annonces/-r464601913",
-  "titre": "Maison 5 pièces 110 m² Rebréchien",
+  "titre": "Vente maison Rebréchien 5 pièces 110 m²",
   "ville": "Rebréchien",
   "cp": "45470",
   "prix": 258000,
@@ -22187,7 +22191,7 @@
   "dpe": null,
   "dpe_valeur": null,
   "annee": null,
-  "description": "Vente maison Rebréchien (45470), 5 pièces, 110 m², 258 000 €",
+  "description": "Vente maison Rebréchien (45470) 110 m² 258.000 EUR",
   "photos": [
    "https://cdn.pap.fr/photos/pap/c7/7c/c77c54e2a0bc0aba7d0da5ddfe79fe8e/c-p5.jpg"
   ],
