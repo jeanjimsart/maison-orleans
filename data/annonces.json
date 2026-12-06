@@ -1583,13 +1583,13 @@
   "jardin": true,
   "publication": "2026-11-04T09:30:58.124Z",
   "baisse_signalee": false,
-  "lat": 47.91630223584443,
-  "lon": 1.9152393795166358,
+  "lat": 47.916263235844426,
+  "lon": 1.9152733792118333,
   "bbox": [
-   1.9145692101889058,
-   47.91585307689567,
-   1.9159095488443658,
-   47.91675139479318
+   1.9146032103892454,
+   47.91581407689567,
+   1.9159435480344211,
+   47.91671239479318
   ],
   "premier_vu": "2026-11-15",
   "vu_le": "2026-12-06",
@@ -22170,6 +22170,46 @@
    {
     "date": "2026-12-06",
     "prix": 249750
+   }
+  ]
+ },
+ "pap:464601913": {
+  "source": "pap",
+  "url": "https://www.pap.fr/annonces/-r464601913",
+  "titre": "Maison 5 pièces 110 m² Rebréchien",
+  "ville": "Rebréchien",
+  "cp": "45470",
+  "prix": 258000,
+  "surface": 110,
+  "terrain": null,
+  "pieces": 5,
+  "chambres": null,
+  "dpe": null,
+  "dpe_valeur": null,
+  "annee": null,
+  "description": "Vente maison Rebréchien (45470), 5 pièces, 110 m², 258 000 €",
+  "photos": [
+   "https://cdn.pap.fr/photos/pap/c7/7c/c77c54e2a0bc0aba7d0da5ddfe79fe8e/c-p5.jpg"
+  ],
+  "vendeur": "particulier",
+  "type_annonce": "buy",
+  "neuf": false,
+  "garage": null,
+  "piscine": null,
+  "jardin": null,
+  "publication": null,
+  "baisse_signalee": false,
+  "lat": null,
+  "lon": null,
+  "bbox": null,
+  "flou": null,
+  "premier_vu": "2026-12-06",
+  "vu_le": "2026-12-06",
+  "active": true,
+  "historique": [
+   {
+    "date": "2026-12-06",
+    "prix": 258000
    }
   ]
  }
