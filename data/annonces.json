@@ -429,7 +429,7 @@
   "dpe": "F",
   "dpe_valeur": 357,
   "annee": null,
-  "description": "Maison 73,18m² implantée sur un terrain de 325m²\nMaison sur sous-sol semi-enterré, avec grande véranda sur jardin, garage et comble garage aménagé.\n\nDans la maison, vous trouverez une entrée, une cuisine, deux chambres, un grand séjour/salon, une salle de douche et un wc individuel.\n\nEn sous-sol, une cuisine, une buanderie, ateliers, une cave.\n\nUn garage avec comble aménagé.\n\nUne véranda sur jardin.\n\nQuartier Saint Marc, dans une petite rue pavillonnaire, proche commerces et activités, Tramway B,\n\nPour plus d'informations et convenir d'une visite, contacter Sébastien PRESSIAT au <span class=\"importDescriptionDecorator\" data-type=\"phone\">06.25.67.41.40</span>\n\nHonoraires d'agence à la charge du vendeur.\nConsultez nos tarifs sur le site de Immobilier Email.\nAnnonce publiée le 06/12/2026 par Sébastien Pressiat <span class=\"importDescriptionDecorator\" data-type=\"phone\">0625674140</span>, RSAC 841676307 - agent commercial indépendant de IMMOBILIER EMAIL SAS - EI, Tribunal de Commerce de Orléans",
+  "description": "Maison 73,18m² implantée sur un terrain de 325m²\nMaison sur sous-sol semi-enterré, avec grande véranda sur jardin, garage et comble garage aménagé.\n\nDans la maison, vous trouverez une entrée, une cuisine, deux chambres, un grand séjour/salon, une salle de douche et un wc individuel.\n\nEn sous-sol, une cuisine, une buanderie, ateliers, une cave.\n\nUn garage avec comble aménagé.\n\nUne véranda sur jardin.\n\nQuartier Saint Marc, dans une petite rue pavillonnaire, proche commerces et activités, Tramway B,\n\nPour plus d'informations et convenir d'une visite, contacter Sébastien PRESSIAT au <span class=\"importDescriptionDecorator\" data-type=\"phone\">06.25.67.41.40</span>\n\nHonoraires d'agence à la charge du vendeur.\nConsultez nos tarifs sur le site de Immobilier Email.\nAnnonce publiée le 07/12/2026 par Sébastien Pressiat <span class=\"importDescriptionDecorator\" data-type=\"phone\">0625674140</span>, RSAC 841676307 - agent commercial indépendant de IMMOBILIER EMAIL SAS - EI, Tribunal de Commerce de Orléans",
   "photos": [
    "https://photos.ubiflow.net/671474/558383252/photos/1.jpg?INSOON_EB_5512801818_20261106181208",
    "https://photos.ubiflow.net/671474/558383252/photos/2.jpg?INSOON_EB_5512801818_20261106181209",
@@ -461,8 +461,8 @@
    47.908583728316714
   ],
   "premier_vu": "2026-11-15",
-  "vu_le": "2026-12-06",
-  "active": false,
+  "vu_le": "2026-12-07",
+  "active": true,
   "historique": [
    {
     "date": "2026-11-15",
@@ -987,7 +987,7 @@
   ],
   "premier_vu": "2026-11-15",
   "vu_le": "2026-12-07",
-  "active": true,
+  "active": false,
   "historique": [
    {
     "date": "2026-11-15",
@@ -16676,13 +16676,13 @@
   "terrasse": true,
   "publication": "2026-11-19T13:59:18.455Z",
   "baisse_signalee": false,
-  "lat": 47.927719802302974,
-  "lon": 1.8903151964776426,
+  "lat": 47.927710802302975,
+  "lon": 1.8903181961464812,
   "bbox": [
-   1.8869637168179265,
-   47.925473981421966,
-   1.8936666761373586,
-   47.92996562318398
+   1.8869667170699318,
+   47.92546498142197,
+   1.8936696752230306,
+   47.92995662318398
   ],
   "flou": "disk",
   "flou_rayon": 250,
