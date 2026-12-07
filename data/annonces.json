@@ -5706,7 +5706,7 @@
   ],
   "premier_vu": "2026-11-15",
   "vu_le": "2026-12-07",
-  "active": true,
+  "active": false,
   "historique": [
    {
     "date": "2026-11-15",
@@ -6771,7 +6771,7 @@
   "piscine": null,
   "jardin": true,
   "publication": "1970-01-01T00:00:00.000Z",
-  "baisse_signalee": true,
+  "baisse_signalee": false,
   "lat": 47.91574162037236,
   "lon": 1.9170229353715937,
   "bbox": [
@@ -11001,7 +11001,7 @@
  "bienici:netty-company58494kzv-house-4870": {
   "source": "bienici",
   "url": "https://www.bienici.com/annonce/netty-company58494kzv-house-4870",
-  "titre": "Maison à vendre Fay-aux-Loges",
+  "titre": "Fay-aux-Loges | Maison de 120 m² sur 716 m² de terrain",
   "ville": "Fay-aux-Loges",
   "cp": "45450",
   "prix": 226300,
@@ -12678,7 +12678,7 @@
   ],
   "premier_vu": "2026-11-15",
   "vu_le": "2026-12-07",
-  "active": true,
+  "active": false,
   "historique": [
    {
     "date": "2026-11-15",
@@ -22214,6 +22214,63 @@
    {
     "date": "2026-12-06",
     "prix": 258000
+   }
+  ]
+ },
+ "bienici:ag450883-565569926": {
+  "source": "bienici",
+  "url": "https://www.bienici.com/annonce/ag450883-565569926",
+  "titre": "QUARTIER SAINT-MARC - Maison de caractère de 175 m² avec studio indépendant et grange de 100 m²",
+  "ville": "Orléans",
+  "cp": "45000",
+  "prix": 423000,
+  "surface": 175,
+  "terrain": null,
+  "pieces": 5,
+  "chambres": 3,
+  "dpe": "B",
+  "dpe_valeur": 102,
+  "annee": 1900,
+  "description": "Maison de caractère de 175 m² avec studio indépendant et grange de 100 m²\nLe charme de l'ancien, de beaux volumes et un potentiel rare !\n\nSituée dans le quartier recherché de Saint-Marc à Orléans, cette belle maison de caractère d'environ 175 m² saura vous séduire par son authenticité, ses volumes généreux et la qualité de ses prestations.\n\nDès l'entrée, vous découvrirez une agréable pièce de vie spacieuse et lumineuse, sublimée par le charme de l'ancien et ses éléments de caractère. Le vaste séjour, ouvert sur une cuisine conviviale, offre un bel espace de réception et de partage, avec un accès direct au jardin pour profiter pleinement des beaux jours.\n\nLa maison dispose de 3 chambres, offrant un espace de vie confortable pour toute la famille.\n\nPour un confort optimal en toute saison, la maison est également équipée d'un système de climatisation réversible.\n\nVéritable atout supplémentaire : un studio avec entrée indépendante, idéal pour accueillir famille et amis, exercer une activité professionnelle ou envisager un projet locatif.\n\nÀ l'extérieur, vous profiterez d'un jardin agréable, ainsi que d'une grange d'environ 100 m², offrant de nombreuses possibilités d'aménagement, de stockage ou de projets complémentaires.\n\nAutre avantage majeur : aucuns travaux à prévoir !  Vous n'aurez plus qu'à poser vos valises et profiter de cette maison pleine de charme.\n\nLes atouts de ce bien : Environ 175 m² habitables /  3 chambres / Studio indépendant avec sa propre entrée / Vaste séjour avec cuisine ouverte / Accès direct au jardin / Système de climatisation réversible / Grange d'environ 100 m² / Charme et authenticité de l'ancien / Aucun travaux à prévoir\n\nQuartier Saint-Marc à Orléans – Une maison rare sur le secteur, qui conjugue charme, confort et multiples possibilités. À découvrir sans tarder !",
+  "photos": [
+   "https://photos.ubiflow.net/450883/565569926/photos/1.jpg?INSOON_EB_5512801818_20261207164111",
+   "https://photos.ubiflow.net/450883/565569926/photos/2.jpg?INSOON_EB_5512801818_20261207164111",
+   "https://photos.ubiflow.net/450883/565569926/photos/3.jpg?INSOON_EB_5512801818_20261207164111",
+   "https://photos.ubiflow.net/450883/565569926/photos/4.jpg?INSOON_EB_5512801818_20261207164111",
+   "https://photos.ubiflow.net/450883/565569926/photos/5.jpg?INSOON_EB_5512801818_20261207164111",
+   "https://photos.ubiflow.net/450883/565569926/photos/6.jpg?INSOON_EB_5512801818_20261207164111",
+   "https://photos.ubiflow.net/450883/565569926/photos/7.jpg?INSOON_EB_5512801818_20261207164111",
+   "https://photos.ubiflow.net/450883/565569926/photos/8.jpg?INSOON_EB_5512801818_20261207164111",
+   "https://photos.ubiflow.net/450883/565569926/photos/9.jpg?INSOON_EB_5512801818_20261207164111"
+  ],
+  "vendeur": "agency",
+  "type_annonce": "buy",
+  "neuf": false,
+  "garage": false,
+  "piscine": false,
+  "jardin": null,
+  "cave": false,
+  "cheminee": false,
+  "terrasse": false,
+  "publication": "2026-12-07T16:57:22.290Z",
+  "baisse_signalee": false,
+  "lat": 47.91001575809782,
+  "lon": 1.932929599789528,
+  "bbox": [
+   1.9322595154400746,
+   47.90956659914918,
+   1.9335996841389813,
+   47.91046491704646
+  ],
+  "flou": "disk",
+  "flou_rayon": 50,
+  "premier_vu": "2026-12-07",
+  "vu_le": "2026-12-07",
+  "active": true,
+  "historique": [
+   {
+    "date": "2026-12-07",
+    "prix": 423000
    }
   ]
  }
