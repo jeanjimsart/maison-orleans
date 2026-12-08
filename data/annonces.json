@@ -3277,10 +3277,10 @@
   "annee": 2001,
   "description": "A Vendre Maison a Orléans comprenant :<br> Entrée avec placard , cuisine aménagée et équipée , salon salle a manger , toilette .<br> Au 1er / Palier , 3 chambres dont 1 avec grand placard , salle d 'eau , toilette , dégagement avec placard .<br> Garage , terrain de 172m2 sans vis a vis .<br> A proximité de tout commerce .<br> A visiter rapidement , contacter Mme Le frapper karine <span class=\"importDescriptionDecorator\" data-type=\"phone\">0647076189</span><br>   - Annonce rédigée et publiée par un Agent Mandataire -",
   "photos": [
+   "https://vendezvotrebien.staticlbi.com/original/images/biens/36/2ee3b3fbf6cc489c76456329911604a4/photo_a4fe84ed38df5cc5a7e65125e5677d76.jpg",
    "https://vendezvotrebien.staticlbi.com/original/images/biens/36/2ee3b3fbf6cc489c76456329911604a4/photo_95ffaefe868d681d3687b54279a58479.jpg",
    "https://vendezvotrebien.staticlbi.com/original/images/biens/36/2ee3b3fbf6cc489c76456329911604a4/photo_7ddd18816267f2a91a5188f51b0c11cb.jpg",
    "https://vendezvotrebien.staticlbi.com/original/images/biens/36/2ee3b3fbf6cc489c76456329911604a4/photo_5c195ea61e701ec0edb5bd2a2a546958.jpg",
-   "https://vendezvotrebien.staticlbi.com/original/images/biens/36/2ee3b3fbf6cc489c76456329911604a4/photo_a4fe84ed38df5cc5a7e65125e5677d76.jpg",
    "https://vendezvotrebien.staticlbi.com/original/images/biens/36/2ee3b3fbf6cc489c76456329911604a4/photo_e2e54d274d03cf5f76293e5d810a9074.jpg"
   ],
   "vendeur": "mandatary",
@@ -16680,13 +16680,13 @@
   "terrasse": true,
   "publication": "2026-11-19T13:59:18.455Z",
   "baisse_signalee": false,
-  "lat": 47.927710802302975,
-  "lon": 1.8903181961464812,
+  "lat": 47.927719802302974,
+  "lon": 1.8903151964776426,
   "bbox": [
-   1.8869667170699318,
-   47.92546498142197,
-   1.8936696752230306,
-   47.92995662318398
+   1.8869637168179265,
+   47.925473981421966,
+   1.8936666761373586,
+   47.92996562318398
   ],
   "flou": "disk",
   "flou_rayon": 250,
@@ -22401,7 +22401,7 @@
  "pap:464302511": {
   "source": "pap",
   "url": "https://www.pap.fr/annonces/-r464302511",
-  "titre": "Vente maison 6 pièces 123 m² Fleury-les-Aubrais",
+  "titre": "Vente maison Fleury-les-Aubrais (45400) 123 m²",
   "ville": "Fleury-les-Aubrais",
   "cp": "45400",
   "prix": 289375,
@@ -22412,7 +22412,7 @@
   "dpe": null,
   "dpe_valeur": null,
   "annee": null,
-  "description": "Vente maison Fleury-les-Aubrais (45400) 123 m² 289.375 EUR",
+  "description": "Un 6 pièces de 123 m² arrive en vente à Fleury-les-Aubrais (45400)",
   "photos": [],
   "vendeur": "particulier",
   "type_annonce": "buy",
