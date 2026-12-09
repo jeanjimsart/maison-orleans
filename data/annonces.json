@@ -2055,7 +2055,7 @@
   "piscine": null,
   "jardin": true,
   "publication": "2026-10-28T18:45:21.703Z",
-  "baisse_signalee": true,
+  "baisse_signalee": false,
   "lat": 47.88489962997032,
   "lon": 1.8849041242905396,
   "bbox": [
@@ -4430,7 +4430,7 @@
  "bienici:netty-company58494kzv-house-4340": {
   "source": "bienici",
   "url": "https://www.bienici.com/annonce/netty-company58494kzv-house-4340",
-  "titre": "St-Marc - Maison familiale avec garage et grenier aménageable",
+  "titre": "Maison familiale à vendre à Orléans Saint-Marc, garage et gre",
   "ville": "Orléans",
   "cp": "45000",
   "prix": 289000,
@@ -6897,7 +6897,7 @@
   ],
   "premier_vu": "2026-11-15",
   "vu_le": "2026-12-09",
-  "active": true,
+  "active": false,
   "historique": [
    {
     "date": "2026-11-15",
@@ -13974,7 +13974,7 @@
   ],
   "premier_vu": "2026-11-15",
   "vu_le": "2026-12-09",
-  "active": true,
+  "active": false,
   "historique": [
    {
     "date": "2026-11-15",
@@ -15873,7 +15873,7 @@
  "bienici:netty-company58494kzv-house-1832": {
   "source": "bienici",
   "url": "https://www.bienici.com/annonce/netty-company58494kzv-house-1832",
-  "titre": "VENTE d'une maison T8 (180 m²) à JARGEAU",
+  "titre": "Maison de caractère 6 chambres à vendre à Jargeau, terrain de",
   "ville": "Jargeau",
   "cp": "45150",
   "prix": 280000,
@@ -17809,7 +17809,7 @@
   "dpe": "D",
   "dpe_valeur": 216,
   "annee": null,
-  "description": "Située à Orléans, cette ancienne longère rénovée en 2016 offre près de 85 m² habitables sur deux niveaux, avec un espace extérieur et 2 places de stationnements.<br>Elle se compose des espaces suivants :<br>Au rez-de-chaussée :<br>- Une entrée avec WC indépendant,<br>- Un salon et un espace salle à manger avec cuisine ouverte équipée,<br>- Un espace cellier / buanderie,<br>À l'étage :<br>- Deux chambres avec placard,<br>- Une salle d'eau,<br>- WC indépendant,<br>Sous le auvent, une terrasse offre un espace extérieur abrité pour déjeuner. La cour fermée par un portail permet de stationner une voiture. Une seconde place privative se trouve sur un parking extérieur à une quinzaine de mètres.<br>La maison affiche un DPE est classé D.<br>Venez découvrir cette maison, dont l'intérieur en très bon état vous permet d'emménager dès la remise des clés, sans travaux à prévoir.<br>Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : www.georisques.gouv.fr.<br>Honoraires à la charge du vendeur.  Classe énergie D, Classe climat B Montant estimé des dépenses annuelles d'énergie pour un usage standard : entre 1700.00 € et 2340.00 € sur les années 2021, 2022 et 2023 (abonnements compris). Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : georisques.gouv.fr. <br>Votre conseiller L'ADN IMMO : Clément LECAS<br>Agent commercial (Entreprise individuelle)  <br>  RSAC 894503911",
+  "description": "Située à Orléans, cette ancienne longère rénovée en 2016 offre près de 85 m² habitables sur deux niveaux, avec un espace extérieur et 2 places de stationnements.<br>Elle se compose des espaces suivants :<br>Au rez-de-chaussée :<br>- Une entrée avec WC indépendant,<br>- Un salon et un espace salle à manger avec cuisine ouverte équipée,<br>- Un espace cellier / buanderie,<br>À l'étage :<br>- Deux chambres avec placard,<br>- Une salle d'eau,<br>- WC indépendant,<br>Sous le auvent, une terrasse offre un espace extérieur abrité pour déjeuner. La cour fermée par un portail permet de stationner une voiture. Une seconde place privative se trouve sur un parking extérieur à une quinzaine de mètres.<br>La maison affiche un DPE est classé D.<br>Venez découvrir cette maison, dont l'intérieur en très bon état vous permet d'emménager dès la remise des clés, sans travaux à prévoir.<br>Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : www.georisques.gouv.fr.<br>Honoraires à la charge du vendeur.  Classe énergie D, Classe climat B Montant estimé des dépenses annuelles d'énergie pour un usage standard : entre 1700.00 € et 2340.00 € sur les années 2021, 2022 et 2023 (abonnements compris). Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : georisques.gouv.fr. Ce bien vous est proposé par un agent commercial (Entreprise individuelle). <br>Votre conseiller L'ADN IMMO : Clément LECAS<br>Agent commercial (Entreprise individuelle)  <br>  RSAC 894503911",
   "photos": [
    "https://img.netty.immo/product/company56118jmd/VM1212/17952584851_VM1212_21_original.jpg",
    "https://img.netty.immo/product/company56118jmd/VM1212/17952584781_VM1212_18_original.jpg",
@@ -21891,7 +21891,7 @@
   "flou_rayon": 125,
   "premier_vu": "2026-12-04",
   "vu_le": "2026-12-09",
-  "active": true,
+  "active": false,
   "historique": [
    {
     "date": "2026-12-04",
@@ -22614,6 +22614,66 @@
    {
     "date": "2026-12-09",
     "prix": 342400
+   }
+  ]
+ },
+ "bienici:ag440414-566027642": {
+  "source": "bienici",
+  "url": "https://www.bienici.com/annonce/ag440414-566027642",
+  "titre": "Exclusivité - Maison bourgeoise en hyper centre à Chateauneuf Sur Loire avec double garage, cave et dépendance",
+  "ville": "Châteauneuf-sur-Loire",
+  "cp": "45110",
+  "prix": 378000,
+  "surface": 210,
+  "terrain": 255,
+  "pieces": 6,
+  "chambres": 5,
+  "dpe": "C",
+  "dpe_valeur": 156,
+  "annee": 1900,
+  "description": "Delphine VENON vous présente  dans le centre ville de Châteauneuf sur Loire, à 2 pas des commerces et des écoles, une maison bourgeoise avec beaucoup de cachet  comprenant au rdc : Entrée avec carreaux de ciment, séjour, salon avec cheminée, cuisine aménagée et équipée, Wc, escalier avec monte-escalier Stannah récent. Au 1er étage : Palier, salle d'eau/ Wc,  bureau, 3 chambres  Au 2ème étage : Suite parentale de 60 m² environ avec salle de bains (à rafraichir) .  Belle cave voutée . Dépendance aménageable de  32 m² environ avec grenier au dessus. Double garage avec accès direct sur rue. Terrasse pavée et jardin clos de murs  de  255 m² environ - Chauffage  par pompe à chaleur air/eau installée en 2023. Budget : 378 000  euros Honoraires inclus  5 % TTC charge acquéreur soit 360 000  euros hors honoraires.\nClasse énergie C  - Montant estimé des dépenses annuelles d'énergie pour un usage standard entre 3 010 et  4 130  euros indexées aux années 2021, 2022 et 2023 (abonnement compris)\nPour visiter et obtenir plus de renseignements, contactez Delphine VENON au <span class=\"importDescriptionDecorator\" data-type=\"phone\">06.11.73.16.67</span> -  Mandat n° 475085 -   Achat, vente, estimation, valorisation immobilière, contactez Delphine VENON votre Conseiller Immobilier à Châteauneuf sur Loire - ESTIMATION GRATUITE\nLes informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : www.georisques.gouv.fr\nCette présente annonce a été rédigée sous la responsabilité éditoriale de Delphine VENON,  conseiller immobilier indépendant à Châteauneuf sur Loire sous portage salarial agissant auprès de la SAS PROPRIETES PRIVEES, Réseau national immobilier, au capital de 40000  euros, 44 ALLÉE DES CINQ CONTINENTS - ZAC LE CHÊNE FERRÉ, 44120 VERTOU, RCS Nantes n° 487 624 777 00040, Carte professionnelle T et G n° CPI 4401 2016 000 010 388 CCI Nantes-Saint Nazaire. Garantie GALIAN - 89 rue de la Boétie, 75008 Paris - Le professionnel garantit et sécurise votre projet immobilier (5.00 % honoraires TTC à la charge de l'acquéreur.)",
+  "photos": [
+   "https://photos.ubiflow.net/440414/566027642/photos/1.jpg?INSOON_EB_5512801818_20261209151621",
+   "https://photos.ubiflow.net/440414/566027642/photos/2.jpg?INSOON_EB_5512801818_20261209151621",
+   "https://photos.ubiflow.net/440414/566027642/photos/3.jpg?INSOON_EB_5512801818_20261209151621",
+   "https://photos.ubiflow.net/440414/566027642/photos/4.jpg?INSOON_EB_5512801818_20261209151621",
+   "https://photos.ubiflow.net/440414/566027642/photos/5.jpg?INSOON_EB_5512801818_20261209151621",
+   "https://photos.ubiflow.net/440414/566027642/photos/6.jpg?INSOON_EB_5512801818_20261209151621",
+   "https://photos.ubiflow.net/440414/566027642/photos/7.jpg?INSOON_EB_5512801818_20261209151621",
+   "https://photos.ubiflow.net/440414/566027642/photos/8.jpg?INSOON_EB_5512801818_20261209151621",
+   "https://photos.ubiflow.net/440414/566027642/photos/9.jpg?INSOON_EB_5512801818_20261209151621",
+   "https://photos.ubiflow.net/440414/566027642/photos/10.jpg?INSOON_EB_5512801818_20261209151621",
+   "https://photos.ubiflow.net/440414/566027642/photos/11.jpg?INSOON_EB_5512801818_20261209151621",
+   "https://photos.ubiflow.net/440414/566027642/photos/12.jpg?INSOON_EB_5512801818_20261209151621"
+  ],
+  "vendeur": "mandatary",
+  "type_annonce": "buy",
+  "neuf": false,
+  "garage": false,
+  "piscine": false,
+  "jardin": true,
+  "cave": null,
+  "cheminee": true,
+  "terrasse": null,
+  "publication": "2026-12-09T14:39:03.377Z",
+  "baisse_signalee": false,
+  "lat": 47.86797084616746,
+  "lon": 2.2166568423290034,
+  "bbox": [
+   2.209961818969408,
+   47.86347913919082,
+   2.2233518656885987,
+   47.872462553144096
+  ],
+  "flou": "disk",
+  "flou_rayon": 500,
+  "premier_vu": "2026-12-09",
+  "vu_le": "2026-12-09",
+  "active": true,
+  "historique": [
+   {
+    "date": "2026-12-09",
+    "prix": 378000
    }
   ]
  }
