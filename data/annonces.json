@@ -582,7 +582,7 @@
   ],
   "premier_vu": "2026-11-15",
   "vu_le": "2026-12-09",
-  "active": true,
+  "active": false,
   "historique": [
    {
     "date": "2026-11-15",
@@ -5874,13 +5874,13 @@
   "jardin": null,
   "publication": "1970-01-01T00:00:00.000Z",
   "baisse_signalee": false,
-  "lat": 47.90231558415278,
-  "lon": 1.9025520851468007,
+  "lat": 47.902278584152775,
+  "lon": 1.902538082139016,
   "bbox": [
-   1.895852123100981,
-   47.89782387709753,
-   1.9092520471926204,
-   47.90680729120803
+   1.895838124882083,
+   47.89778687709754,
+   1.9092380393959492,
+   47.90677029120801
   ],
   "premier_vu": "2026-11-15",
   "vu_le": "2026-12-09",
@@ -5942,7 +5942,7 @@
   ],
   "premier_vu": "2026-11-15",
   "vu_le": "2026-12-09",
-  "active": true,
+  "active": false,
   "historique": [
    {
     "date": "2026-11-15",
@@ -8988,7 +8988,7 @@
   ],
   "premier_vu": "2026-11-15",
   "vu_le": "2026-12-09",
-  "active": true,
+  "active": false,
   "historique": [
    {
     "date": "2026-11-15",
@@ -17809,7 +17809,7 @@
   "dpe": "D",
   "dpe_valeur": 216,
   "annee": null,
-  "description": "Située à Orléans, cette ancienne longère rénovée en 2016 offre près de 85 m² habitables sur deux niveaux, avec un espace extérieur et 2 places de stationnements.<br>Elle se compose des espaces suivants :<br>Au rez-de-chaussée :<br>- Une entrée avec WC indépendant,<br>- Un salon et un espace salle à manger avec cuisine ouverte équipée,<br>- Un espace cellier / buanderie,<br>À l'étage :<br>- Deux chambres avec placard,<br>- Une salle d'eau,<br>- WC indépendant,<br>Sous le auvent, une terrasse offre un espace extérieur abrité pour déjeuner. La cour fermée par un portail permet de stationner une voiture. Une seconde place privative se trouve sur un parking extérieur à une quinzaine de mètres.<br>La maison affiche un DPE est classé D.<br>Venez découvrir cette maison, dont l'intérieur en très bon état vous permet d'emménager dès la remise des clés, sans travaux à prévoir.<br>Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : www.georisques.gouv.fr.<br>Honoraires à la charge du vendeur.  Classe énergie D, Classe climat B Montant estimé des dépenses annuelles d'énergie pour un usage standard : entre 1700.00 € et 2340.00 € sur les années 2021, 2022 et 2023 (abonnements compris). Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : georisques.gouv.fr. Ce bien vous est proposé par un agent commercial (Entreprise individuelle). <br>Votre conseiller L'ADN IMMO : Clément LECAS<br>Agent commercial (Entreprise individuelle)  <br>  RSAC 894503911",
+  "description": "Située à Orléans, cette ancienne longère rénovée en 2016 offre près de 85 m² habitables sur deux niveaux, avec un espace extérieur et 2 places de stationnements.<br>Elle se compose des espaces suivants :<br>Au rez-de-chaussée :<br>- Une entrée avec WC indépendant,<br>- Un salon et un espace salle à manger avec cuisine ouverte équipée,<br>- Un espace cellier / buanderie,<br>À l'étage :<br>- Deux chambres avec placard,<br>- Une salle d'eau,<br>- WC indépendant,<br>Sous le auvent, une terrasse offre un espace extérieur abrité pour déjeuner. La cour fermée par un portail permet de stationner une voiture. Une seconde place privative se trouve sur un parking extérieur à une quinzaine de mètres.<br>La maison affiche un DPE est classé D.<br>Venez découvrir cette maison, dont l'intérieur en très bon état vous permet d'emménager dès la remise des clés, sans travaux à prévoir.<br>Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : www.georisques.gouv.fr.<br>Honoraires à la charge du vendeur.  Classe énergie D, Classe climat B Montant estimé des dépenses annuelles d'énergie pour un usage standard : entre 1700.00 € et 2340.00 € sur les années 2021, 2022 et 2023 (abonnements compris). Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : georisques.gouv.fr. <br>Votre conseiller L'ADN IMMO : Clément LECAS<br>Agent commercial (Entreprise individuelle)  <br>  RSAC 894503911",
   "photos": [
    "https://img.netty.immo/product/company56118jmd/VM1212/17952584851_VM1212_21_original.jpg",
    "https://img.netty.immo/product/company56118jmd/VM1212/17952584781_VM1212_18_original.jpg",
@@ -22560,6 +22560,60 @@
    {
     "date": "2026-12-09",
     "prix": 249000
+   }
+  ]
+ },
+ "bienici:apimo-87688332": {
+  "source": "bienici",
+  "url": "https://www.bienici.com/annonce/apimo-87688332",
+  "titre": "Maison 103m² à Châteauneuf-sur-Loire (45110) 3ch - terrain 1280m² - 342 400 €",
+  "ville": "Châteauneuf-sur-Loire",
+  "cp": "45110",
+  "prix": 342400,
+  "surface": 103,
+  "terrain": 1280,
+  "pieces": 4,
+  "chambres": 3,
+  "dpe": null,
+  "dpe_valeur": null,
+  "annee": null,
+  "description": "Envie d'une maison qui s'adapte vraiment à votre quotidien? Voici un exemple de projet Maisons CPR de 103 m² avec 3 chambres, pour un budget global de 342 400 €. Lumière naturelle, conception pensée pour l'usage et personnalisation poussée pour un résultat qui vous ressemble vraiment.\n\nChaque espace est pensé pour être fonctionnel, confortable et adapté à votre quotidien.\n\nChez Maisons CPR, la qualité des matériaux et des équipements n'est jamais une option. Elle fait partie du projet.\n\nChauffage air-eau par pompe à chaleur DAIKIN.\n\nVolets roulants motorisés par radio IO + pack domotique DELTA DORE.\n\nSanitaires GROHE / Jacob Delafon.\n\nPortes extérieures BEL'M et intérieures RIGHINI.\n\nMenuiseries BOUVET.\n\nRespect de la réglementation RE 2020.\n\nCe projet n'est qu'un point de départ : chez Maisons CPR, chaque maison est conçue sur mesure, en fonction de vos envies et de votre budget.\n\nParce qu'un projet sur-mesure doit aussi être un projet sécurisé, nous vous garantissons : garantie constructeur 10 ans et prix ferme et définitif au contrat.\n\nC'est cette rigueur qui fait la différence.\n\nMaisons CPR : 35 ans d'expérience - 4 000 maisons réalisées.\n\nContactez-nous via la messagerie Le Bon Coin pour étudier votre projet : commune, budget, surface, nombre de chambres.\n\nNous vous recontactons pour échanger sur votre projet.",
+  "photos": [
+   "https://media.apimo.pro/cache/1892d36db0244d761e4bafaa5805f4f6_748e64ac2d_2400-original.jpg",
+   "https://media.apimo.pro/cache/d53e8ba7532a5a1fb80bd8de4fd67bad_85992e4ece_1920-original.jpg",
+   "https://media.apimo.pro/cache/948ea702db8ebb440469a52da05093f3_b3f51fc1c5_1920-original.jpg",
+   "https://media.apimo.pro/cache/4ef3cce3fae55362cd4daa3a06cf910c_b6a1a01834_1920-original.jpg",
+   "https://media.apimo.pro/cache/f273500c7ccc3231edfe39fd4abb5ead_ee246a3730_1920-original.jpg",
+   "https://media.apimo.pro/cache/9d6dda9a71c5fb6c24b2c6cae2fe0ea1_ae83b02d7d_1920-original.jpg"
+  ],
+  "vendeur": "builder",
+  "type_annonce": "buy",
+  "neuf": true,
+  "garage": false,
+  "piscine": null,
+  "jardin": true,
+  "cave": null,
+  "cheminee": null,
+  "terrasse": null,
+  "publication": "2026-12-09T10:26:36.049Z",
+  "baisse_signalee": false,
+  "lat": 47.87274,
+  "lon": 2.22316,
+  "bbox": [
+   2.2231599999999996,
+   47.87273999999999,
+   2.2231600000000005,
+   47.87274000000001
+  ],
+  "flou": "exact",
+  "flou_rayon": null,
+  "premier_vu": "2026-12-09",
+  "vu_le": "2026-12-09",
+  "active": true,
+  "historique": [
+   {
+    "date": "2026-12-09",
+    "prix": 342400
    }
   ]
  }
