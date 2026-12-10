@@ -2709,7 +2709,7 @@
   ],
   "premier_vu": "2026-11-15",
   "vu_le": "2026-12-10",
-  "active": true,
+  "active": false,
   "historique": [
    {
     "date": "2026-11-15",
@@ -13977,8 +13977,8 @@
    47.875883054315544
   ],
   "premier_vu": "2026-11-15",
-  "vu_le": "2026-12-09",
-  "active": false,
+  "vu_le": "2026-12-10",
+  "active": true,
   "historique": [
    {
     "date": "2026-11-15",
@@ -20283,7 +20283,7 @@
  "pap:465403230": {
   "source": "pap",
   "url": "https://www.pap.fr/annonces/-r465403230",
-  "titre": "Maison 5 pièces 110 m² Saint-Jean-de-la-Ruelle",
+  "titre": "Vente maison Saint-Jean-de-la-Ruelle",
   "ville": "Saint-Jean-de-la-Ruelle",
   "cp": "45140",
   "prix": 225000,
@@ -20294,7 +20294,7 @@
   "dpe": null,
   "dpe_valeur": null,
   "annee": null,
-  "description": "Vente maison Saint-Jean-de-la-Ruelle (45140) 110 m², 225 000 €",
+  "description": "Vente maison, Saint-Jean-de-la-Ruelle (45140), 110 m², 5 pièces, 225 000 EUR.",
   "photos": [],
   "vendeur": "particulier",
   "type_annonce": "buy",
@@ -20321,7 +20321,7 @@
  "pap:465700741": {
   "source": "pap",
   "url": "https://www.pap.fr/annonces/-r465700741",
-  "titre": "Maison 5 pièces 79 m² Fay-aux-Loges",
+  "titre": "Vente maison Fay-aux-Loges",
   "ville": "Fay-aux-Loges",
   "cp": "45450",
   "prix": 185000,
@@ -20332,7 +20332,7 @@
   "dpe": null,
   "dpe_valeur": null,
   "annee": null,
-  "description": "Vente maison Fay-aux-Loges (45450) 79 m², 185 000 €",
+  "description": "Vente maison, Fay-aux-Loges (45450), 79 m², 5 pièces, 185 000 EUR.",
   "photos": [],
   "vendeur": "particulier",
   "type_annonce": "buy",
@@ -20931,7 +20931,7 @@
   "dpe": "C",
   "dpe_valeur": 157,
   "annee": 2011,
-  "description": "? VITRY-AUX-LOGES – 5 CHAMBRES, VIE DE PLAIN-PIED ET VASTE JARDIN<br>L'ADN Immo vous propose à la vente : cette maison individuelle construite en 2011, située à Vitry-aux-Loges, dans un environnement calme et verdoyant.<br> <br>D'une superficie de 131 m² loi Carrez et environ 145 m² au sol, elle bénéficie d'une distribution fonctionnelle, parfaitement adaptée à la vie de famille.<br>Au rez-de-chaussée, vous profiterez d'une spacieuse pièce de vie lumineuse avec cuisine ouverte, tournée vers la terrasse et le jardin.<br>Ce niveau permet également de vivre de plain-pied grâce à ses trois chambres, sa salle d'eau et son WC indépendant. Un cellier attenant avec le garage complète ce niveau.<br>À l'étage, l'espace nuit se poursuit avec deux grandes chambres et une salle de bains avec WC.<br>Vous trouverez également, une belle mezzanine offrant un espace supplémentaire qui peut devenir le coin jeux des enfants, un salon TV ou un bureau.<br>À l'extérieur, la maison est implantée sur une parcelle d'environ 1 586 m², dont près de 1 450 m² de jardin. Ce vaste espace permet de profiter pleinement des beaux jours.<br>Côté stationnement, le garage peut accueillir un véhicule et l'allée permet d'en stationner environ trois autres.<br>Bien entretenue, la maison ne nécessite pas de gros travaux. Un rafraîchissement peut être envisagé selon les goûts. Le chauffage électrique individuel est complété par un poêle à bois, et l'eau chaude est produite par un ballon électrique. La maison est classée C au DPE.<br>Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : www.georisques.gouv.fr<br>Classe énergie C, Classe climat A Montant estimé des dépenses annuelles d'énergie pour un usage standard : entre 1690.00 € et 2350.00 € sur les années 2021, 2022 et 2023 (abonnements compris). Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : georisques.gouv.fr. Ce bien vous est proposé par un agent commercial (Entreprise individuelle). <br>Votre conseiller L'ADN IMMO : Charline CHARBONNET<br>Agent commercial (Entreprise individuelle)  <br>  RSAC 932776784",
+  "description": "? VITRY-AUX-LOGES – 5 CHAMBRES, VIE DE PLAIN-PIED ET VASTE JARDIN<br>L'ADN Immo vous propose à la vente : cette maison individuelle construite en 2011, située à Vitry-aux-Loges, dans un environnement calme et verdoyant.<br> <br>D'une superficie de 131 m² loi Carrez et environ 145 m² au sol, elle bénéficie d'une distribution fonctionnelle, parfaitement adaptée à la vie de famille.<br>Au rez-de-chaussée, vous profiterez d'une spacieuse pièce de vie lumineuse avec cuisine ouverte, tournée vers la terrasse et le jardin.<br>Ce niveau permet également de vivre de plain-pied grâce à ses trois chambres, sa salle d'eau et son WC indépendant. Un cellier attenant avec le garage complète ce niveau.<br>À l'étage, l'espace nuit se poursuit avec deux grandes chambres et une salle de bains avec WC.<br>Vous trouverez également, une belle mezzanine offrant un espace supplémentaire qui peut devenir le coin jeux des enfants, un salon TV ou un bureau.<br>À l'extérieur, la maison est implantée sur une parcelle d'environ 1 586 m², dont près de 1 450 m² de jardin. Ce vaste espace permet de profiter pleinement des beaux jours.<br>Côté stationnement, le garage peut accueillir un véhicule et l'allée permet d'en stationner environ trois autres.<br>Quelques travaux de rafraîchissement et de remise en état sont à prévoir pour redonner à cette maison tout son potentiel. Le chauffage électrique individuel est complété par un poêle à bois, et l'eau chaude est produite par un ballon électrique. La maison bénéficie d'un DPE classé C.<br>Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : www.georisques.gouv.fr<br>Classe énergie C, Classe climat A Montant estimé des dépenses annuelles d'énergie pour un usage standard : entre 1690.00 € et 2350.00 € sur les années 2021, 2022 et 2023 (abonnements compris). Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : georisques.gouv.fr. Ce bien vous est proposé par un agent commercial (Entreprise individuelle). <br>Votre conseiller L'ADN IMMO : Charline CHARBONNET<br>Agent commercial (Entreprise individuelle)  <br>  RSAC 932776784",
   "photos": [
    "https://img.netty.immo/product/company56118jmd/VM1062/17962022611_VM1062_42_original.jpg",
    "https://img.netty.immo/product/company56118jmd/VM1062/17962022631_VM1062_47_original.jpg",
