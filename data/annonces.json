@@ -6662,7 +6662,7 @@
   ],
   "premier_vu": "2026-11-15",
   "vu_le": "2026-12-11",
-  "active": true,
+  "active": false,
   "historique": [
    {
     "date": "2026-11-15",
@@ -9368,7 +9368,7 @@
   "titre": "Charmante maison familiale à Orléans limite Saint-Marceau/Sain",
   "ville": "Orléans",
   "cp": "45100",
-  "prix": 300000,
+  "prix": 299000,
   "surface": 137,
   "terrain": 598,
   "pieces": 5,
@@ -9414,6 +9414,10 @@
    {
     "date": "2026-11-15",
     "prix": 300000
+   },
+   {
+    "date": "2026-12-11",
+    "prix": 299000
    }
   ],
   "flou": "disk",
@@ -21957,6 +21961,7 @@
   "annee": null,
   "description": "Située dans un quartier résidentiel calme au sud d'Orléans, cette maison de 2017, d'environ 100 m² habitables offre un cadre de vie agréable et une distribution idéale pour une vie de famille.\n\nDès l'entrée, vous découvrirez au rez-de-chaussée une belle pièce de vie de plus de 35 m², composée d'un séjour lumineux et d'une cuisine ouverte aménagée, créant un espace convivial et fonctionnel. Un WC indépendant complète ce niveau. Vous bénéficierez également d'un accès direct au garage depuis la maison.\n\nÀ l'étage, le palier distribue trois chambres, une salle de bains ainsi qu'un second WC indépendant.\n\nÀ l'extérieur, vous apprécierez le jardin entièrement clos de 282 m², à l'abri des regards, offrant un cadre idéal pour profiter des journées ensoleillées et partager des moments en famille ou entre amis.\n\nUn garage permettant de stationner un véhicule ainsi qu'une place de parking privative viennent compléter les prestations de cette maison.\n\nCôté confort, le logement dispose d'un chauffage individuel au gaz et de menuiseries en double vitrage.\n\nSon emplacement constitue également un véritable atout : implantée dans un secteur pavillonnaire recherché pour son calme, la maison se trouve à proximité des commerces, des écoles et des services de proximité. Les écoles Henri-Poincaré et René-Guy-Cadou ainsi qu'un arrêt de bus sont accessibles facilement. Les transports en commun permettent de rejoindre le centre d'Orléans et les différents pôles de la métropole, tandis que les principaux axes routiers facilitent les déplacements quotidiens.\n\nUne maison fonctionnelle et agréable à vivre, réunissant espace, extérieur privatif et proximité des commodités.",
   "photos": [
+   "https://media.apimo.pro/cache/58f693e7251d92c693399cb402306a3d_b2155a6247_1920-original.jpg",
    "https://media.apimo.pro/cache/82b8ecd2f36e368347cd0f63bd57c23f_c278c52d10_1920-original.jpg",
    "https://media.apimo.pro/cache/dc30e5f157081132f93cc808a83a3107_f5694a1e5e_1920-original.jpg",
    "https://media.apimo.pro/cache/9a5817a2be7fd884f48ba633f81dbfdd_1fe732fbe5_1920-original.jpg",
@@ -22776,6 +22781,59 @@
    {
     "date": "2026-12-10",
     "prix": 249750
+   }
+  ]
+ },
+ "bienici:square-habitat-immo-facile-43506938": {
+  "source": "bienici",
+  "url": "https://www.bienici.com/annonce/square-habitat-immo-facile-43506938",
+  "titre": "Maison Orleans 5 pièce(s) 95.35 m2",
+  "ville": "Orléans",
+  "cp": "45000",
+  "prix": 225000,
+  "surface": 95.35,
+  "terrain": 191,
+  "pieces": 5,
+  "chambres": 4,
+  "dpe": "D",
+  "dpe_valeur": 154,
+  "annee": 2010,
+  "description": "Une belle opportunité à saisir ! Maison familiale avec jardin privatif, garage et stationnement !<br>Construite en 2010, cette maison offre un cadre de vie agréable et fonctionnel.<br>Au rez-de-chaussée, vous découvrirez une entrée, une cuisine, un salon-séjour lumineux avec accès direct au jardin privatif, ainsi qu'un WC indépendant.<br>À l'étage, un palier dessert quatre belles chambres et une salle de bains équipée d'une baignoire et d'une douche.<br>Pour compléter ce bien, vous bénéficierez également d'un garage privatif et d'une place de stationnement privative.<br>Un bien idéal pour un premier achat ou un investissement locatif. À découvrir sans tarder !<br>Travaux de rafraichissement à prévoir.<br>Photos remaniées par l'IA.<br>Copropriété de 21 lots - dont 21 lots habitation. (Pas de procédure en cours).<br>Charges annuelles : 2200.00 euros.",
+  "photos": [
+   "https://media.immo-facile.com/office17/sh_secteur_centre_loire/catalog/images/pr_p/4/3/5/0/6/9/3/8/43506938a.jpg?DATEMAJ=11/12/2026-12:10:12",
+   "https://media.immo-facile.com/office17/sh_secteur_centre_loire/catalog/images/pr_p/4/3/5/0/6/9/3/8/43506938b.jpg?DATEMAJ=11/12/2026-12:10:12",
+   "https://media.immo-facile.com/office17/sh_secteur_centre_loire/catalog/images/pr_p/4/3/5/0/6/9/3/8/43506938c.jpg?DATEMAJ=11/12/2026-12:10:12",
+   "https://media.immo-facile.com/office17/sh_secteur_centre_loire/catalog/images/pr_p/4/3/5/0/6/9/3/8/43506938d.jpg?DATEMAJ=11/12/2026-12:10:12",
+   "https://media.immo-facile.com/office17/sh_secteur_centre_loire/catalog/images/pr_p/4/3/5/0/6/9/3/8/43506938e.jpg?DATEMAJ=11/12/2026-12:10:12"
+  ],
+  "vendeur": "agency",
+  "type_annonce": "buy",
+  "neuf": false,
+  "garage": true,
+  "piscine": false,
+  "jardin": true,
+  "cave": null,
+  "cheminee": false,
+  "terrasse": null,
+  "publication": "2026-12-11T15:29:40.293Z",
+  "baisse_signalee": false,
+  "lat": 47.90570359135909,
+  "lon": 1.9339665557929238,
+  "bbox": [
+   1.9332965202903005,
+   47.90525443241058,
+   1.934636591295547,
+   47.906152750307605
+  ],
+  "flou": "disk",
+  "flou_rayon": 50,
+  "premier_vu": "2026-12-11",
+  "vu_le": "2026-12-11",
+  "active": true,
+  "historique": [
+   {
+    "date": "2026-12-11",
+    "prix": 225000
    }
   ]
  }
