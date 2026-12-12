@@ -4641,7 +4641,7 @@
   "piscine": false,
   "jardin": true,
   "publication": "1970-01-01T00:00:00.000Z",
-  "baisse_signalee": true,
+  "baisse_signalee": false,
   "lat": 47.921652196517094,
   "lon": 1.8906080381786896,
   "bbox": [
@@ -21060,7 +21060,7 @@
  "pap:466001879": {
   "source": "pap",
   "url": "https://www.pap.fr/annonces/-r466001879",
-  "titre": "Vente maison Orléans (45) 160 m²",
+  "titre": "Vente maison Orléans (45) 6 pièces 160 m²",
   "ville": "Orléans",
   "cp": "45000",
   "prix": 335000,
@@ -21071,8 +21071,10 @@
   "dpe": null,
   "dpe_valeur": null,
   "annee": null,
-  "description": "Vente maison Orléans (45), 160 m², 6 pièces, 335.000 EUR",
-  "photos": [],
+  "description": "Vente maison Orléans (45) - 6 pièces · 160 m² - 335.000 €",
+  "photos": [
+   "https://cdn.pap.fr/photos/pap/7b/45/7b455820bdc7c9213bc68f81ed5e4587/7-p5.jpg"
+  ],
   "vendeur": "particulier",
   "type_annonce": "buy",
   "neuf": false,
@@ -21086,7 +21088,7 @@
   "bbox": null,
   "flou": null,
   "premier_vu": "2026-12-02",
-  "vu_le": "2026-12-03",
+  "vu_le": "2026-12-12",
   "active": true,
   "historique": [
    {
