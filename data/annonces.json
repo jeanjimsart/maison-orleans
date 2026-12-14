@@ -1047,7 +1047,7 @@
   ],
   "premier_vu": "2026-11-15",
   "vu_le": "2026-12-14",
-  "active": true,
+  "active": false,
   "historique": [
    {
     "date": "2026-11-15",
@@ -2085,7 +2085,7 @@
   "titre": "A vendre Orléans Maison",
   "ville": "Orléans",
   "cp": "45100",
-  "prix": 300000,
+  "prix": 299000,
   "surface": 137,
   "terrain": 598,
   "pieces": 6,
@@ -2122,6 +2122,10 @@
    {
     "date": "2026-11-15",
     "prix": 300000
+   },
+   {
+    "date": "2026-12-14",
+    "prix": 299000
    }
   ],
   "flou": "disk",
@@ -2639,13 +2643,13 @@
   "jardin": null,
   "publication": "2026-10-16T09:22:51.273Z",
   "baisse_signalee": false,
-  "lat": 47.90712155685756,
-  "lon": 1.8966693061636946,
+  "lat": 47.9070355568576,
+  "lon": 1.8967833166812844,
   "bbox": [
-   1.8899687055564727,
-   47.90262984979209,
-   1.9033699067709164,
-   47.91161326392303
+   1.8900827272079612,
+   47.902543849792345,
+   1.9034839061546076,
+   47.911527263922856
   ],
   "premier_vu": "2026-11-15",
   "vu_le": "2026-12-14",
@@ -3268,7 +3272,7 @@
   "ville": "Orléans",
   "cp": "45100",
   "prix": 250000,
-  "surface": 85,
+  "surface": 81,
   "terrain": 172,
   "pieces": 4,
   "chambres": 3,
@@ -3291,13 +3295,13 @@
   "jardin": true,
   "publication": "1970-01-01T00:00:00.000Z",
   "baisse_signalee": true,
-  "lat": 47.889974516976004,
-  "lon": 1.8926221555585394,
+  "lat": 47.89066059485481,
+  "lon": 1.890570777792699,
   "bbox": [
-   1.891952329531685,
-   47.88952535802783,
-   1.893291981585394,
-   47.890423675924175
+   1.8872216476584285,
+   47.888414773992494,
+   1.8939199079269695,
+   47.89290641571712
   ],
   "premier_vu": "2026-11-15",
   "vu_le": "2026-12-14",
@@ -3313,7 +3317,7 @@
    }
   ],
   "flou": "disk",
-  "flou_rayon": 50,
+  "flou_rayon": 250,
   "cave": null,
   "cheminee": null,
   "terrasse": null
@@ -10488,7 +10492,7 @@
   ],
   "premier_vu": "2026-11-15",
   "vu_le": "2026-12-14",
-  "active": true,
+  "active": false,
   "historique": [
    {
     "date": "2026-11-15",
@@ -14814,7 +14818,7 @@
   "titre": "A deux pas du canal d'Orléans.\nAu calme\n\nUne maison d'habitation comprenant : \n- au rez-de-chaussée : entrée sur séjour avec une cuisine ouverte aménagée et équipée et insert, deux chambres, salle...",
   "ville": "Fay-aux-Loges",
   "cp": "45450",
-  "prix": 271160,
+  "prix": 260800,
   "surface": 107.81,
   "terrain": 2641,
   "pieces": 5,
@@ -14833,7 +14837,7 @@
   "piscine": null,
   "jardin": null,
   "publication": "2026-11-05T14:16:06Z",
-  "baisse_signalee": false,
+  "baisse_signalee": true,
   "lat": null,
   "lon": null,
   "bbox": null,
@@ -14844,6 +14848,10 @@
    {
     "date": "2026-11-15",
     "prix": 271160
+   },
+   {
+    "date": "2026-12-14",
+    "prix": 260800
    }
   ]
  },
