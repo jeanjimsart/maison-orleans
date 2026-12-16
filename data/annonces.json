@@ -6666,7 +6666,7 @@
   ],
   "premier_vu": "2026-11-15",
   "vu_le": "2026-12-16",
-  "active": true,
+  "active": false,
   "historique": [
    {
     "date": "2026-11-15",
@@ -22230,7 +22230,7 @@
  "pap:464601913": {
   "source": "pap",
   "url": "https://www.pap.fr/annonces/-r464601913",
-  "titre": "Vente maison Rebréchien 110 m²",
+  "titre": "Vente maison Rebréchien (45470) 110 m²",
   "ville": "Rebréchien",
   "cp": "45470",
   "prix": 258000,
@@ -22241,7 +22241,7 @@
   "dpe": null,
   "dpe_valeur": null,
   "annee": null,
-  "description": "Un 5 pièces de 110 m² arrive en vente à Rebréchien (45470)",
+  "description": "Vente maison Rebréchien (45470) 110 m² 258.000 EUR, 5 pièces",
   "photos": [
    "https://cdn.pap.fr/photos/pap/c7/7c/c77c54e2a0bc0aba7d0da5ddfe79fe8e/c-p5.jpg"
   ],
@@ -22258,7 +22258,7 @@
   "bbox": null,
   "flou": null,
   "premier_vu": "2026-12-06",
-  "vu_le": "2026-12-07",
+  "vu_le": "2026-12-16",
   "active": true,
   "historique": [
    {
