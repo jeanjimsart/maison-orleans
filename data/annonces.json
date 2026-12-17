@@ -220,7 +220,7 @@
   ],
   "premier_vu": "2026-11-15",
   "vu_le": "2026-12-17",
-  "active": true,
+  "active": false,
   "historique": [
    {
     "date": "2026-11-15",
@@ -3422,7 +3422,7 @@
   "piscine": false,
   "jardin": true,
   "publication": "1970-01-01T00:00:00.000Z",
-  "baisse_signalee": true,
+  "baisse_signalee": false,
   "lat": 47.89717996891222,
   "lon": 1.8780177334265593,
   "bbox": [
@@ -6670,7 +6670,7 @@
   ],
   "premier_vu": "2026-11-15",
   "vu_le": "2026-12-17",
-  "active": true,
+  "active": false,
   "historique": [
    {
     "date": "2026-11-15",
@@ -11893,7 +11893,7 @@
   ],
   "premier_vu": "2026-11-15",
   "vu_le": "2026-12-17",
-  "active": true,
+  "active": false,
   "historique": [
    {
     "date": "2026-11-15",
@@ -14968,7 +14968,7 @@
   "bbox": null,
   "premier_vu": "2026-11-15",
   "vu_le": "2026-12-17",
-  "active": true,
+  "active": false,
   "historique": [
    {
     "date": "2026-11-15",
@@ -18130,13 +18130,13 @@
   "terrasse": null,
   "publication": "1970-01-01T00:00:00.000Z",
   "baisse_signalee": true,
-  "lat": 47.906213620372256,
-  "lon": 1.9091838832847503,
+  "lat": 47.906233620372284,
+  "lon": 1.9090698833940563,
   "bbox": [
-   1.9085138484293802,
-   47.905764461423736,
-   1.9098539181401204,
-   47.906662779320776
+   1.9083998482797853,
+   47.905784461423714,
+   1.9097399185083272,
+   47.90668277932085
   ],
   "flou": "disk",
   "flou_rayon": 50,
@@ -23524,6 +23524,45 @@
    {
     "date": "2026-12-17",
     "prix": 388750
+   }
+  ]
+ },
+ "notaires:2114615": {
+  "source": "notaires",
+  "url": "https://www.immobilier.notaires.fr/fr/annonce-immo/vente/maison/chateauneuf-sur-loire-45/2114615",
+  "titre": "Une maison d'habitation constituant un ancien corps de ferme comprenant trois bâtiments savoir : \nUne partie habitation sur deux niveaux composée d'une entrée, séjour avec cheminée, cuisine, une...",
+  "ville": "Châteauneuf-sur-Loire",
+  "cp": "45110",
+  "prix": 234900,
+  "surface": 222.03,
+  "terrain": 7121,
+  "pieces": 9,
+  "chambres": 7,
+  "dpe": null,
+  "dpe_valeur": null,
+  "annee": null,
+  "description": "Une maison d'habitation constituant un ancien corps de ferme comprenant trois bâtiments savoir : \nUne partie habitation sur deux niveaux composée d'une entrée, séjour avec cheminée, cuisine, une...",
+  "photos": [
+   "https://media.immobilier.notaires.fr/inotr/media/29/45021/2114615/ac7b3207_VGA.jpg"
+  ],
+  "vendeur": "notaire",
+  "type_annonce": "buy",
+  "neuf": false,
+  "garage": null,
+  "piscine": null,
+  "jardin": null,
+  "publication": "2026-12-07T09:16:29Z",
+  "baisse_signalee": false,
+  "lat": null,
+  "lon": null,
+  "bbox": null,
+  "premier_vu": "2026-12-17",
+  "vu_le": "2026-12-17",
+  "active": true,
+  "historique": [
+   {
+    "date": "2026-12-17",
+    "prix": 234900
    }
   ]
  }
