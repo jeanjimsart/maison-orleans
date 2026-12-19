@@ -6535,7 +6535,7 @@
   "piscine": false,
   "jardin": true,
   "publication": "1970-01-01T00:00:00.000Z",
-  "baisse_signalee": true,
+  "baisse_signalee": false,
   "lat": 47.91026770101501,
   "lon": 1.9215719823889261,
   "bbox": [
@@ -9174,7 +9174,7 @@
   ],
   "premier_vu": "2026-11-15",
   "vu_le": "2026-12-19",
-  "active": true,
+  "active": false,
   "historique": [
    {
     "date": "2026-11-15",
@@ -22832,7 +22832,7 @@
   "dpe": "D",
   "dpe_valeur": 154,
   "annee": 2010,
-  "description": "Une belle opportunité à saisir ! Maison familiale avec jardin privatif, garage et stationnement !<br>Construite en 2010, cette maison offre un cadre de vie agréable et fonctionnel.<br>Au rez-de-chaussée, vous découvrirez une entrée, une cuisine, un salon-séjour lumineux avec accès direct au jardin privatif, ainsi qu'un WC indépendant.<br>À l'étage, un palier dessert quatre belles chambres et une salle de bains équipée d'une baignoire et d'une douche.<br>Pour compléter ce bien, vous bénéficierez également d'un garage privatif et d'une place de stationnement privative.<br>Un bien idéal pour un premier achat ou un investissement locatif. À découvrir sans tarder !<br>Travaux de rafraichissement à prévoir.<br>Photos remaniées par l'IA.<br>Copropriété de 21 lots - dont 21 lots habitation. (Pas de procédure en cours).<br>Charges annuelles : 2200.00 euros.",
+  "description": "Une belle opportunité à saisir ! Maison familiale avec jardin privatif, garage et stationnement !<br>Construite en 2010, cette maison offre un cadre de vie agréable et fonctionnel.<br>Au rez-de-chaussée, vous découvrirez une entrée, une cuisine, un salon-séjour lumineux avec accès direct au jardin privatif, ainsi qu'un WC indépendant.<br>À l'étage, un palier dessert quatre belles chambres et une salle de bains équipée d'une baignoire et d'une douche.<br>Pour compléter ce bien, vous bénéficierez également d'un garage privatif et d'une place de stationnement privative.<br>Un bien idéal pour un premier achat ou un investissement locatif. À découvrir sans tarder !<br>Travaux de rafraichissement à prévoir.<br>Photos remaniées par l'IA.<br>Copropriété de 21 lots - dont 21 lots habitation. (Pas de procédure en cours).<br>Charges annuelles : 748.00 euros.",
   "photos": [
    "https://media.immo-facile.com/office17/sh_secteur_centre_loire/catalog/images/pr_p/4/3/5/0/6/9/3/8/43506938a.jpg?DATEMAJ=11/12/2026-12:10:12",
    "https://media.immo-facile.com/office17/sh_secteur_centre_loire/catalog/images/pr_p/4/3/5/0/6/9/3/8/43506938b.jpg?DATEMAJ=11/12/2026-12:10:12",
