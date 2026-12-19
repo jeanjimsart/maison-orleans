@@ -6669,8 +6669,8 @@
    47.928282249840564
   ],
   "premier_vu": "2026-11-15",
-  "vu_le": "2026-12-17",
-  "active": false,
+  "vu_le": "2026-12-19",
+  "active": true,
   "historique": [
    {
     "date": "2026-11-15",
@@ -23863,6 +23863,63 @@
    {
     "date": "2026-12-19",
     "prix": 339900
+   }
+  ]
+ },
+ "bienici:entities-1110006-3990059": {
+  "source": "bienici",
+  "url": "https://www.bienici.com/annonce/entities-1110006-3990059",
+  "titre": "Maison &agrave; construire &agrave; Orléans (45000)",
+  "ville": "Orléans",
+  "cp": "45000",
+  "prix": 335000,
+  "surface": 90,
+  "terrain": 732,
+  "pieces": 4,
+  "chambres": 3,
+  "dpe": "A",
+  "dpe_valeur": null,
+  "annee": null,
+  "description": "Une maison de plain-pied, trois chambres et un jardin pour profiter pleinement des beaux jours : découvrez la Natilys 3, un modèle qui associe architecture contemporaine et confort au quotidien.<br>Sur ce terrain de 732 m² situé à Orléans, nous vous proposons de réaliser cette maison à ossature bois au plan en L, dont l'organisation permet de créer une agréable harmonie entre les espaces intérieurs et le jardin.<br>La pièce de vie constitue le coeur de la maison. Ouverte sur la cuisine et largement éclairée par de belles ouvertures, elle offre un espace convivial pour partager les moments du quotidien. Sa disposition permet de profiter naturellement de l'extérieur et de prolonger les moments de détente vers le jardin.<br>L'espace nuit, distinct de la pièce de vie, accueille trois chambres confortables. Chacun dispose ainsi de son propre espace, dans une maison où les déplacements restent simples et pratiques grâce à une organisation entièrement de plain-pied.<br>Son architecture en L, ses lignes contemporaines et ses ouvertures généreuses donnent à la Natilys 3 une personnalité agréable et fonctionnelle. La construction à ossature bois vient compléter ses atouts en matière de confort thermique.<br>Une maison familiale pensée pour profiter de chaque espace, à découvrir sur ce beau terrain orléanais.<br>Envie d'en savoir plus ? Retrouvez également les réalisations de notre agence Natilia Rambouillet et contactez notre équipe pour découvrir les maisons déjà construites !<br>Le prix comprend le terrain (127 900 €) et la construction de la maison (hors frais de notaire, VRD et aménagements extérieurs).<br>Terrain sous réserve de disponibilité auprès de notre partenaire foncier.\nTerrain proposé par un partenaire foncier selon disponibilités et autorisation de publicité au prix de 127 900 €. Hors droit d'enregistrement et frais de notaire. Terrain + Maison proposés au prix de 335 000 € (Hors branchements et raccordements, papiers peints, peintures, revêtement de sol dans les chambres. Tarif modifiable sans préavis). Etiquette énergie : A. Différents modèles disponibles pour ce terrain. Assurances et garanties du constructeur (RC professionnelle, décennale, dommage ouvrage, garantie de remboursement de l'acompte,  livraison à prix et délai convenu) : <span class=\"importDescriptionDecorator\" data-url=\"https://maison-natilia.fr/mentions-legales/\" data-type=\"unhandledUrl\">https://maison-natilia.fr/mentions-legales/</span>.",
+  "photos": [
+   "https://docs.entities.fr//MaisonsFranceConfort/14345111/vue-natilys--ardoise--90--3-chambres.jpeg",
+   "https://docs.entities.fr//MaisonsFranceConfort/14345112/vue-natilys--ardoise--90--3-chambres.jpeg",
+   "https://docs.entities.fr//MaisonsFranceConfort/14345113/vue-natilys--ardoise--90--3-chambres.jpeg",
+   "https://docs.entities.fr//MaisonsFranceConfort/14345114/vue-natilys--ardoise--90--3-chambres.jpeg",
+   "https://docs.entities.fr//MaisonsFranceConfort/14345115/vue-natilys--ardoise--90--3-chambres.jpeg",
+   "https://docs.entities.fr//MaisonsFranceConfort/14345116/vue-natilys--ardoise--90--3-chambres.jpeg",
+   "https://docs.entities.fr//MaisonsFranceConfort/14345117/vue-natilys--ardoise--90--3-chambres.jpeg",
+   "https://docs.entities.fr//MaisonsFranceConfort/14345118/terrain-annonce-orleans732.jpeg",
+   "https://docs.entities.fr//MaisonsFranceConfort/14345110/plan-natilys--ardoise--90--3-chambres.jpeg"
+  ],
+  "vendeur": "builder",
+  "type_annonce": "buy",
+  "neuf": true,
+  "garage": false,
+  "piscine": null,
+  "jardin": true,
+  "cave": null,
+  "cheminee": null,
+  "terrasse": null,
+  "publication": "2026-12-19T15:06:42.014Z",
+  "baisse_signalee": false,
+  "lat": 47.901683,
+  "lon": 1.910751,
+  "bbox": [
+   1.9107509999999999,
+   47.90168299999999,
+   1.9107510000000003,
+   47.901683000000006
+  ],
+  "flou": "exact",
+  "flou_rayon": null,
+  "premier_vu": "2026-12-19",
+  "vu_le": "2026-12-19",
+  "active": true,
+  "historique": [
+   {
+    "date": "2026-12-19",
+    "prix": 335000
    }
   ]
  }
