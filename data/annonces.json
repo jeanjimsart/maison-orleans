@@ -20301,10 +20301,10 @@
  "pap:465403230": {
   "source": "pap",
   "url": "https://www.pap.fr/annonces/-r465403230",
-  "titre": "Vente maison Saint-Jean-de-la-Ruelle 110 m²",
+  "titre": "Vente maison 5 pièces 110 m² Saint-Jean-de-la-Ruelle",
   "ville": "Saint-Jean-de-la-Ruelle",
   "cp": "45140",
-  "prix": 225000,
+  "prix": 212000,
   "surface": 110,
   "terrain": null,
   "pieces": 5,
@@ -20312,7 +20312,7 @@
   "dpe": null,
   "dpe_valeur": null,
   "annee": null,
-  "description": "Vente maison 5 pièces, 110 m², Saint-Jean-de-la-Ruelle (45140), 225.000 EUR (alerte PAP)",
+  "description": "Vente maison Saint-Jean-de-la-Ruelle (45140) 110 m² 212.000 EUR",
   "photos": [],
   "vendeur": "particulier",
   "type_annonce": "buy",
@@ -20327,22 +20327,26 @@
   "bbox": null,
   "flou": null,
   "premier_vu": "2026-11-30",
-  "vu_le": "2026-12-11",
+  "vu_le": "2026-12-20",
   "active": true,
   "historique": [
    {
     "date": "2026-11-30",
     "prix": 225000
+   },
+   {
+    "date": "2026-12-20",
+    "prix": 212000
    }
   ]
  },
  "pap:465700741": {
   "source": "pap",
   "url": "https://www.pap.fr/annonces/-r465700741",
-  "titre": "Vente maison Fay-aux-Loges 79 m²",
+  "titre": "Vente maison 5 pièces 79 m² Fay-aux-Loges",
   "ville": "Fay-aux-Loges",
   "cp": "45450",
-  "prix": 185000,
+  "prix": 179000,
   "surface": 79,
   "terrain": null,
   "pieces": 5,
@@ -20350,7 +20354,7 @@
   "dpe": null,
   "dpe_valeur": null,
   "annee": null,
-  "description": "Vente maison 5 pièces, 79 m², Fay-aux-Loges (45450), 185.000 EUR (alerte PAP)",
+  "description": "Vente maison Fay-aux-Loges (45450) 79 m² 179.000 EUR",
   "photos": [],
   "vendeur": "particulier",
   "type_annonce": "buy",
@@ -20365,12 +20369,16 @@
   "bbox": null,
   "flou": null,
   "premier_vu": "2026-11-30",
-  "vu_le": "2026-12-11",
+  "vu_le": "2026-12-20",
   "active": true,
   "historique": [
    {
     "date": "2026-11-30",
     "prix": 185000
+   },
+   {
+    "date": "2026-12-20",
+    "prix": 179000
    }
   ]
  },
@@ -23918,7 +23926,7 @@
   "flou_rayon": null,
   "premier_vu": "2026-12-19",
   "vu_le": "2026-12-20",
-  "active": true,
+  "active": false,
   "historique": [
    {
     "date": "2026-12-19",
