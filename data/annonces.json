@@ -17420,7 +17420,7 @@
   "cheminee": null,
   "terrasse": false,
   "publication": "1970-01-01T00:00:00.000Z",
-  "baisse_signalee": true,
+  "baisse_signalee": false,
   "lat": 47.902733605,
   "lon": 1.908606557,
   "bbox": [
@@ -20312,7 +20312,7 @@
   "dpe": null,
   "dpe_valeur": null,
   "annee": null,
-  "description": "Vente maison Saint-Jean-de-la-Ruelle (45140) 110 m² 212.000 EUR",
+  "description": "Vente maison, Saint-Jean-de-la-Ruelle (45140), 110 m², 212.000 EUR (alerte PAP)",
   "photos": [],
   "vendeur": "particulier",
   "type_annonce": "buy",
@@ -20354,7 +20354,7 @@
   "dpe": null,
   "dpe_valeur": null,
   "annee": null,
-  "description": "Vente maison Fay-aux-Loges (45450) 79 m² 179.000 EUR",
+  "description": "Vente maison, Fay-aux-Loges (45450), 79 m², 179.000 EUR (alerte PAP)",
   "photos": [],
   "vendeur": "particulier",
   "type_annonce": "buy",
@@ -23880,10 +23880,7 @@
   "titre": "Maison &agrave; construire &agrave; Orléans (45000)",
   "ville": "Orléans",
   "cp": "45000",
-  "prix": [
-   335000,
-   null
-  ],
+  "prix": 335000,
   "surface": 90,
   "terrain": 732,
   "pieces": 4,
@@ -23926,7 +23923,7 @@
   "flou_rayon": null,
   "premier_vu": "2026-12-19",
   "vu_le": "2026-12-20",
-  "active": false,
+  "active": true,
   "historique": [
    {
     "date": "2026-12-19",
@@ -23934,10 +23931,7 @@
    },
    {
     "date": "2026-12-20",
-    "prix": [
-     335000,
-     null
-    ]
+    "prix": 335000
    }
   ]
  }
