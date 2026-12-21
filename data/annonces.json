@@ -3636,10 +3636,10 @@
   "annee": null,
   "description": "Découvrez cette superbe maison bourgeoise entièrement rénovée située au coeur du quartier Madeleine à Orléans. D'une surface d'environ 120 m2, elle offre un cadre de vie élégant et confortable, idéal pour une famille ou un couple à la recherche de prestations de qualité. <br> Au rez-de-chaussée, vous profiterez d'un vaste salon-séjour lumineux et d'une cuisine moderne, une buanderie et des toilettes séparées.<br> Au premier étage, un palier dessert 2 chambres, une salle d'eau des toilettes, puis au second et dernier étage, une suite parentale sous combles avec poutres apparentes , et une salle d'eau<br> À l'extérieur, une agréable terrasse et un emplacement de parking privatif ajoutent au confort de ce bien rare sur le secteur.<br> Une cave et un local à vélos complètent ce bien d'exception.<br> Beaux matériaux, parquets chêne, salles d'eau de qualité, <br> Située au calme, face à l'ancien hopital Madeleine et dans une copropriété sécurisée bien tenue(charges courantes annuelles 1000EUR).<br> Proche tous commerces, bords de Loire, Tram B, ecoles.<br> PHOTOS NON CONTRACTUELLES.<br> Les honoraires sont à charge vendeur<br> DPE: C<br> GES: B<br> Contacter Véronique de La Peschardière tél: <span class=\"importDescriptionDecorator\" data-type=\"phone\">06 87 44 81 84</span> , Agent commercial immatriculé au RSAC d'Orléans sous le No 521 550 772<br>Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : www.georisques.gouv.fr   - Annonce rédigée et publiée par un Agent Mandataire -",
   "photos": [
+   "https://loireimmobilier.staticlbi.com/original/images/biens/3/d3aabe904655361d7eee7811ee42b699/photo_67210e31326703352d108ada558d6272.jpg",
    "https://loireimmobilier.staticlbi.com/original/images/biens/3/d3aabe904655361d7eee7811ee42b699/photo_b86561a757fe4358140bf8980ece3a06.jpg",
    "https://loireimmobilier.staticlbi.com/original/images/biens/3/d3aabe904655361d7eee7811ee42b699/photo_1f45c527f06ef45d2de8a43ea36dfafd.jpg",
    "https://loireimmobilier.staticlbi.com/original/images/biens/3/d3aabe904655361d7eee7811ee42b699/photo_e29641051900450824c1ef6339688ad0.jpg",
-   "https://loireimmobilier.staticlbi.com/original/images/biens/3/d3aabe904655361d7eee7811ee42b699/photo_67210e31326703352d108ada558d6272.jpg",
    "https://loireimmobilier.staticlbi.com/original/images/biens/3/d3aabe904655361d7eee7811ee42b699/photo_11fbcdd838d8c264d8584cd24ccec946.jpg",
    "https://loireimmobilier.staticlbi.com/original/images/biens/3/d3aabe904655361d7eee7811ee42b699/photo_54ad5d9561d20de2a8339c9a55879e81.jpg",
    "https://loireimmobilier.staticlbi.com/original/images/biens/3/d3aabe904655361d7eee7811ee42b699/photo_cada8a62c22d63ba13750de2d4b458cb.jpg",
@@ -16073,7 +16073,7 @@
  "pap:463303659": {
   "source": "pap",
   "url": "https://www.pap.fr/annonces/-r463303659",
-  "titre": "Maison 6 pièces 160 m² Châteauneuf-sur-Loire",
+  "titre": "Vente maison Châteauneuf-sur-Loire 6 pièces 160 m² (nouveau prix)",
   "ville": "Châteauneuf-sur-Loire",
   "cp": "45110",
   "prix": 339000,
@@ -16084,7 +16084,7 @@
   "dpe": null,
   "dpe_valeur": null,
   "annee": null,
-  "description": "Vente maison Châteauneuf-sur-Loire (45110) 6 pièces 160 m² 339.000 € - Nouveau prix",
+  "description": "Vente maison · Châteauneuf-sur-Loire (45110) · 6 pièces · 160 m² · 339.000 € · Nouveau prix",
   "photos": [
    "https://cdn.pap.fr/photos/pap/fa/ea/faeaf0ccdbd0e562a1d1963692f25bb2/f-p5.jpg"
   ],
@@ -23926,8 +23926,8 @@
   "flou": "exact",
   "flou_rayon": null,
   "premier_vu": "2026-12-19",
-  "vu_le": "2026-12-20",
-  "active": false,
+  "vu_le": "2026-12-21",
+  "active": true,
   "historique": [
    {
     "date": "2026-12-19",
@@ -23936,13 +23936,17 @@
    {
     "date": "2026-12-20",
     "prix": 335000
+   },
+   {
+    "date": "2026-12-21",
+    "prix": 335000
    }
   ]
  },
  "leboncoin:3333171571": {
   "source": "leboncoin",
   "url": "https://www.leboncoin.fr/vi/3333171571.htm",
-  "titre": "Maison 6 pièces 105 m² Châteauneuf-sur-Loire",
+  "titre": "Maison 6 pièces 105 m²",
   "ville": "Châteauneuf-sur-Loire",
   "cp": "45110",
   "prix": 329300,
