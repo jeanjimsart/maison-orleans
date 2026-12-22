@@ -1825,8 +1825,8 @@
    47.8693347554259
   ],
   "premier_vu": "2026-11-15",
-  "vu_le": "2026-11-27",
-  "active": false,
+  "vu_le": "2026-12-22",
+  "active": true,
   "historique": [
    {
     "date": "2026-11-15",
@@ -4130,8 +4130,8 @@
    47.90543211607233
   ],
   "premier_vu": "2026-11-15",
-  "vu_le": "2026-11-27",
-  "active": false,
+  "vu_le": "2026-12-22",
+  "active": true,
   "historique": [
    {
     "date": "2026-11-15",
@@ -4421,8 +4421,8 @@
    47.8901535648945
   ],
   "premier_vu": "2026-11-15",
-  "vu_le": "2026-11-27",
-  "active": false,
+  "vu_le": "2026-12-22",
+  "active": true,
   "historique": [
    {
     "date": "2026-11-15",
@@ -5713,8 +5713,8 @@
    47.83382227088305
   ],
   "premier_vu": "2026-11-15",
-  "vu_le": "2026-12-07",
-  "active": false,
+  "vu_le": "2026-12-22",
+  "active": true,
   "historique": [
    {
     "date": "2026-11-15",
@@ -6307,8 +6307,8 @@
    47.90263762245667
   ],
   "premier_vu": "2026-11-15",
-  "vu_le": "2026-11-27",
-  "active": false,
+  "vu_le": "2026-12-22",
+  "active": true,
   "historique": [
    {
     "date": "2026-11-15",
@@ -18954,8 +18954,8 @@
   "flou": "disk",
   "flou_rayon": 50,
   "premier_vu": "2026-11-26",
-  "vu_le": "2026-11-27",
-  "active": false,
+  "vu_le": "2026-12-22",
+  "active": true,
   "historique": [
    {
     "date": "2026-11-26",
@@ -19094,8 +19094,8 @@
   "flou": "disk",
   "flou_rayon": 250,
   "premier_vu": "2026-11-26",
-  "vu_le": "2026-11-27",
-  "active": false,
+  "vu_le": "2026-12-22",
+  "active": true,
   "historique": [
    {
     "date": "2026-11-26",
@@ -23927,7 +23927,7 @@
   "flou_rayon": null,
   "premier_vu": "2026-12-19",
   "vu_le": "2026-12-22",
-  "active": true,
+  "active": false,
   "historique": [
    {
     "date": "2026-12-19",
@@ -23988,6 +23988,66 @@
    {
     "date": "2026-12-21",
     "prix": 329300
+   }
+  ]
+ },
+ "bienici:era-2-61868918": {
+  "source": "bienici",
+  "url": "https://www.bienici.com/annonce/era-2-61868918",
+  "titre": "DUNOIS jolie maison Bourgeoise avec cachet,  jardin. Garage en location",
+  "ville": "Orléans",
+  "cp": "45000",
+  "prix": 424000,
+  "surface": 171,
+  "terrain": 207,
+  "pieces": 8,
+  "chambres": 5,
+  "dpe": "D",
+  "dpe_valeur": 236,
+  "annee": 1910,
+  "description": "Dunois maison de famille de style bourgeoise ayant conservé son cachet avec jardin et garage en location à côté.<br>Maison de 171 m² baignée de lumière avec son salon et ses cheminées,.<br>La salle à manger et la cuisine donnent sur une terrasse exposée ouest où vous prendrez vos apéros au coucher de soleil. <br>4 grandes chambres et une 5 ème plus un bureau, des placards partout,  salle de bains et salle d'eau et aussi WC à chaque niveau.<br>Dépendance 11 m² dans le jardin et sous-sol complet pour stocker des affaires.<br>Chauffage au gaz - double vitrage et volets roulants en partie arrière.<br>Location d'un garage fermé à 15 m de la maison.",
+  "photos": [
+   "https://media.immo-facile.com/office4/eraorleans_09122026/catalog/images/pr_p/6/1/8/6/8/9/1/8/61868918a.jpg?DATEMAJ=12/12/2026-13:44:36",
+   "https://media.immo-facile.com/office4/eraorleans_09122026/catalog/images/pr_p/6/1/8/6/8/9/1/8/61868918b.jpg?DATEMAJ=12/12/2026-13:44:36",
+   "https://media.immo-facile.com/office4/eraorleans_09122026/catalog/images/pr_p/6/1/8/6/8/9/1/8/61868918c.jpg?DATEMAJ=12/12/2026-13:44:36",
+   "https://media.immo-facile.com/office4/eraorleans_09122026/catalog/images/pr_p/6/1/8/6/8/9/1/8/61868918d.jpg?DATEMAJ=12/12/2026-13:44:36",
+   "https://media.immo-facile.com/office4/eraorleans_09122026/catalog/images/pr_p/6/1/8/6/8/9/1/8/61868918e.jpg?DATEMAJ=12/12/2026-13:44:36",
+   "https://media.immo-facile.com/office4/eraorleans_09122026/catalog/images/pr_p/6/1/8/6/8/9/1/8/61868918f.jpg?DATEMAJ=12/12/2026-13:44:36",
+   "https://media.immo-facile.com/office4/eraorleans_09122026/catalog/images/pr_p/6/1/8/6/8/9/1/8/61868918g.jpg?DATEMAJ=12/12/2026-13:44:36",
+   "https://media.immo-facile.com/office4/eraorleans_09122026/catalog/images/pr_p/6/1/8/6/8/9/1/8/61868918h.jpg?DATEMAJ=12/12/2026-13:44:36",
+   "https://media.immo-facile.com/office4/eraorleans_09122026/catalog/images/pr_p/6/1/8/6/8/9/1/8/61868918i.jpg?DATEMAJ=12/12/2026-13:44:37",
+   "https://media.immo-facile.com/office4/eraorleans_09122026/catalog/images/pr_p/6/1/8/6/8/9/1/8/61868918j.jpg?DATEMAJ=12/12/2026-13:44:37",
+   "https://media.immo-facile.com/office4/eraorleans_09122026/catalog/images/pr_p/6/1/8/6/8/9/1/8/61868918k.jpg?DATEMAJ=12/12/2026-13:44:37",
+   "https://media.immo-facile.com/office4/eraorleans_09122026/catalog/images/pr_p/6/1/8/6/8/9/1/8/61868918l.jpg?DATEMAJ=12/12/2026-13:44:37"
+  ],
+  "vendeur": "agency",
+  "type_annonce": "buy",
+  "neuf": false,
+  "garage": false,
+  "piscine": false,
+  "jardin": true,
+  "cave": true,
+  "cheminee": true,
+  "terrasse": null,
+  "publication": "2026-12-22T09:43:41.627Z",
+  "baisse_signalee": false,
+  "lat": 47.9123542433846,
+  "lon": 1.896043513311549,
+  "bbox": [
+   1.8926929569648547,
+   47.91010842251094,
+   1.8993940696582432,
+   47.91460006425826
+  ],
+  "flou": "disk",
+  "flou_rayon": 250,
+  "premier_vu": "2026-12-22",
+  "vu_le": "2026-12-22",
+  "active": true,
+  "historique": [
+   {
+    "date": "2026-12-22",
+    "prix": 424000
    }
   ]
  }
