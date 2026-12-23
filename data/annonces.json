@@ -5597,7 +5597,7 @@
   ],
   "premier_vu": "2026-11-15",
   "vu_le": "2026-12-23",
-  "active": true,
+  "active": false,
   "historique": [
    {
     "date": "2026-11-15",
@@ -8133,8 +8133,8 @@
    47.884158488177796
   ],
   "premier_vu": "2026-11-15",
-  "vu_le": "2026-11-17",
-  "active": false,
+  "vu_le": "2026-12-23",
+  "active": true,
   "historique": [
    {
     "date": "2026-11-15",
@@ -18955,7 +18955,7 @@
   "flou_rayon": 50,
   "premier_vu": "2026-11-26",
   "vu_le": "2026-12-23",
-  "active": true,
+  "active": false,
   "historique": [
    {
     "date": "2026-11-26",
@@ -23926,8 +23926,8 @@
   "flou": "exact",
   "flou_rayon": null,
   "premier_vu": "2026-12-19",
-  "vu_le": "2026-12-22",
-  "active": false,
+  "vu_le": "2026-12-23",
+  "active": true,
   "historique": [
    {
     "date": "2026-12-19",
@@ -23947,6 +23947,10 @@
    },
    {
     "date": "2026-12-22",
+    "prix": 335000
+   },
+   {
+    "date": "2026-12-23",
     "prix": 335000
    }
   ]
