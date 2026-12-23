@@ -1739,13 +1739,14 @@
   "annee": null,
   "description": "À proximité du bord du  Loiret, découvrez ce superbe plain-pied des années 50 rénové avec soins.<br>Vie au quotidien : Pièce de vie  lumineuse (Sud/Ouest) avec son poêle à bois, prolongée par la terrasse et le jardin. Cuisine ouverte aménagée et équipée.<br>Côté nuit : 2 chambres actuelles, avec la possibilité de rétablir la 3? chambre en un clin d'oeil.<br>Une pièce à destination de bureau ou autres avec entrée indépendante depuis l'extérieur. <br>Les + : Entrée avec buanderie et rangement, salle d'eau, WC séparé, double vitrage partout <br>En extérieur, profitez d'un grand terrain clos et arboré de plus de 1 000 m².<br>Localisation : Tout à pied ou en transport ! Tram Zénith à 700 m, accès routiers rapides et tous commerces à proximité.<br>Une maison coup de coeur à visiter rapidement !<br>Honoraires inclus de  4.17% TTC  à la charge de l'acquéreur. Prix hors honoraires 258 720 €. Classe énergie D, Classe climat B Montant moyen estimé des dépenses annuelles d'énergie pour un usage standard, établi à partir des prix de l'énergie de l'année 2021 : entre 1000.00 et 1400.00 €. Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : georisques.gouv.fr.",
   "photos": [
+   "https://img.netty.immo/productcw/company53696qua/2/VM420/1798024426_VM420_14_original.jpg",
+   "https://img.netty.immo/productcw/company53696qua/2/VM420/1798024429_VM420_16_original.jpg",
+   "https://img.netty.immo/productcw/company53696qua/2/VM420/1798024430_VM420_17_original.jpg",
    "https://img.netty.immo/productcw/company53696qua/2/VM420/1793690126_VM420_9_original.jpg",
-   "https://img.netty.immo/productcw/company53696qua/2/VM420/1793690155_VM420_12_original.jpg",
-   "https://img.netty.immo/productcw/company53696qua/2/VM420/1793689643_VM420_4_original.jpg",
-   "https://img.netty.immo/productcw/company53696qua/2/VM420/1793689637_VM420_3_original.jpg",
+   "https://img.netty.immo/productcw/company53696qua/2/VM420/1798024581_VM420_19_original.jpg",
    "https://img.netty.immo/productcw/company53696qua/2/VM420/1793689659_VM420_6_original.jpg",
+   "https://img.netty.immo/productcw/company53696qua/2/VM420/1798024580_VM420_18_original.jpg",
    "https://img.netty.immo/productcw/company53696qua/2/VM420/1793690145_VM420_11_original.jpg",
-   "https://img.netty.immo/productcw/company53696qua/2/VM420/1793690118_VM420_8_original.jpg",
    "https://img.netty.immo/productcw/company53696qua/2/VM420/1793690133_VM420_10_original.jpg"
   ],
   "vendeur": "agency",
@@ -1886,7 +1887,7 @@
   ],
   "premier_vu": "2026-11-15",
   "vu_le": "2026-12-23",
-  "active": true,
+  "active": false,
   "historique": [
    {
     "date": "2026-11-15",
@@ -2997,7 +2998,7 @@
   "piscine": false,
   "jardin": true,
   "publication": "1970-01-01T00:00:00.000Z",
-  "baisse_signalee": true,
+  "baisse_signalee": false,
   "lat": 47.89361974844267,
   "lon": 1.901064410472499,
   "bbox": [
@@ -5597,7 +5598,7 @@
   ],
   "premier_vu": "2026-11-15",
   "vu_le": "2026-12-23",
-  "active": false,
+  "active": true,
   "historique": [
    {
     "date": "2026-11-15",
@@ -5714,7 +5715,7 @@
   ],
   "premier_vu": "2026-11-15",
   "vu_le": "2026-12-23",
-  "active": true,
+  "active": false,
   "historique": [
    {
     "date": "2026-11-15",
@@ -18131,7 +18132,7 @@
   "cheminee": null,
   "terrasse": null,
   "publication": "1970-01-01T00:00:00.000Z",
-  "baisse_signalee": true,
+  "baisse_signalee": false,
   "lat": 47.906233620372284,
   "lon": 1.9090698833940563,
   "bbox": [
@@ -20501,9 +20502,9 @@
   "annee": 1900,
   "description": "Votre agence Espace Immobilier vous présente une maison ancienne rénovée d'environ 115 m2 comprenant, au rez-de-chaussée, un spacieux séjour salon traversant avec un poêle à bois, une cuisine aménagée et équipée, un agréable patio, une salle d'eau avec WC et un débarras.<br> À l'étage, un palier, une salle de bains avec WC, deux belles chambres et un débarras au deuxième étage.<br> La maison comprend une dépendance avec une chaufferie et une pièce chauffée et isolée pouvant être utilisée comme une chambre, avec un grenier.<br> Deux abris fermés complètent ce bien, ainsi q'un portail motorisé et un arrosage automatique relié au puits.<br> Les atouts de cette maison : pompe à chaleur récente, toiture en bon état, charme de l'ancien, panneaux photovoltaïques.<br>  <br>",
   "photos": [
-   "https://espimmoloiret.staticlbi.com/original/images/biens/1/4b225e17753771ceb92a36b2eb6d031e/photo_4feeed04196b90c1683321613e7ee3ed.png",
-   "https://espimmoloiret.staticlbi.com/original/images/biens/1/4b225e17753771ceb92a36b2eb6d031e/photo_93ad467c7d91800a310d3c67450f7667.png",
    "https://espimmoloiret.staticlbi.com/original/images/biens/1/4b225e17753771ceb92a36b2eb6d031e/photo_6a2006967c449b59a955667d0176c14d.png",
+   "https://espimmoloiret.staticlbi.com/original/images/biens/1/4b225e17753771ceb92a36b2eb6d031e/photo_93ad467c7d91800a310d3c67450f7667.png",
+   "https://espimmoloiret.staticlbi.com/original/images/biens/1/4b225e17753771ceb92a36b2eb6d031e/photo_484f3b045db1a99c76e867bb2bc86f12.png",
    "https://espimmoloiret.staticlbi.com/original/images/biens/1/4b225e17753771ceb92a36b2eb6d031e/photo_23bd5ec4cb115b712434356aa9f275b8.png",
    "https://espimmoloiret.staticlbi.com/original/images/biens/1/4b225e17753771ceb92a36b2eb6d031e/photo_43a8cceaff58ede1786ef7283c6c0f7e.png",
    "https://espimmoloiret.staticlbi.com/original/images/biens/1/4b225e17753771ceb92a36b2eb6d031e/photo_691acbcdeacf4472c77bd869e759d476.png",
@@ -23598,14 +23599,14 @@
   "annee": 2026,
   "description": "Exclusivité ! Maison neuve d'environ 104 m2 à Fay-aux-Loges comprenant, au rez-de-chaussée, un séjour salon climatisé avec une cuisine aménagée et équipée, un cellier, un WC séparé, un dégagement, une suite parentale avec un dressing et une salle d'eau avec une douche à l'italienne.<br> À l'étage, un palier, une salle de bains avec WC et trois chambres, dont deux climatisées.<br> Garage carrelé et isolé.<br> Terrain d'environ 230 m2.<br> Climatisation réversible, maison neuve, taxe foncière réduite et frais de notaire réduits.<br>",
   "photos": [
-   "https://espimmoloiret.staticlbi.com/original/images/biens/1/7d9ce246d311386cf4487f8ae56b5b9e/photo_55974cc961aff491d93d87f95936999c.png",
+   "https://espimmoloiret.staticlbi.com/original/images/biens/1/7d9ce246d311386cf4487f8ae56b5b9e/photo_4d139298fe79905f000eced051ed9fc0.png",
    "https://espimmoloiret.staticlbi.com/original/images/biens/1/7d9ce246d311386cf4487f8ae56b5b9e/photo_3e0457a229165f2e465d80e52074b813.png",
    "https://espimmoloiret.staticlbi.com/original/images/biens/1/7d9ce246d311386cf4487f8ae56b5b9e/photo_dd2e0fd7d373a043bc7f948708076bee.png",
    "https://espimmoloiret.staticlbi.com/original/images/biens/1/7d9ce246d311386cf4487f8ae56b5b9e/photo_5b058ee6af78dc51202661f466c55dac.jpg",
    "https://espimmoloiret.staticlbi.com/original/images/biens/1/7d9ce246d311386cf4487f8ae56b5b9e/photo_bcc4febcb62553c1e4c66914987a8d66.jpg",
    "https://espimmoloiret.staticlbi.com/original/images/biens/1/7d9ce246d311386cf4487f8ae56b5b9e/photo_b71529a4fb2ea24d8c3482b7a917d952.jpg",
    "https://espimmoloiret.staticlbi.com/original/images/biens/1/7d9ce246d311386cf4487f8ae56b5b9e/photo_c583f491876a4fad07fa8390ddc00209.jpg",
-   "https://espimmoloiret.staticlbi.com/original/images/biens/1/7d9ce246d311386cf4487f8ae56b5b9e/photo_4d139298fe79905f000eced051ed9fc0.png"
+   "https://espimmoloiret.staticlbi.com/original/images/biens/1/7d9ce246d311386cf4487f8ae56b5b9e/photo_55974cc961aff491d93d87f95936999c.png"
   ],
   "vendeur": "agency",
   "type_annonce": "buy",
