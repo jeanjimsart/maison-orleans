@@ -5598,7 +5598,7 @@
   ],
   "premier_vu": "2026-11-15",
   "vu_le": "2026-12-24",
-  "active": true,
+  "active": false,
   "historique": [
    {
     "date": "2026-11-15",
@@ -23885,7 +23885,10 @@
   "titre": "Maison &agrave; construire &agrave; Orléans (45000)",
   "ville": "Orléans",
   "cp": "45000",
-  "prix": 335000,
+  "prix": [
+   335000,
+   null
+  ],
   "surface": 90,
   "terrain": 732,
   "pieces": 4,
@@ -23927,8 +23930,8 @@
   "flou": "exact",
   "flou_rayon": null,
   "premier_vu": "2026-12-19",
-  "vu_le": "2026-12-23",
-  "active": false,
+  "vu_le": "2026-12-24",
+  "active": true,
   "historique": [
    {
     "date": "2026-12-19",
@@ -23953,6 +23956,13 @@
    {
     "date": "2026-12-23",
     "prix": 335000
+   },
+   {
+    "date": "2026-12-24",
+    "prix": [
+     335000,
+     null
+    ]
    }
   ]
  },
@@ -24533,6 +24543,66 @@
    {
     "date": "2026-12-24",
     "prix": 256500
+   }
+  ]
+ },
+ "bienici:ag942352-550395449": {
+  "source": "bienici",
+  "url": "https://www.bienici.com/annonce/ag942352-550395449",
+  "titre": "Maison de 7 pièces de 158 m² avec jardin de 800 m² à Orléans",
+  "ville": "Orléans",
+  "cp": "45100",
+  "prix": 427000,
+  "surface": 158,
+  "terrain": 803,
+  "pieces": 7,
+  "chambres": 4,
+  "dpe": "C",
+  "dpe_valeur": 155,
+  "annee": 1948,
+  "description": "Située à Orléans, cette maison individuelle de 7 pièces et 158 m2 offre un cadre de vie idéal pour une famille, avec un grand jardin d'environ 800 m2. Édifiée en 1948 et très bien entretenue, elle se distingue par son ambiance chaleureuse, son séjour confortable, sa salle à manger conviviale et ses quatre chambres qui permettent d'organiser facilement la vie de chacun. Répartie sur deux niveaux, elle propose également des espaces complémentaires appréciables comme un bureau et un cellier, pour conjuguer vie de famille et télétravail dans de bonnes conditions.\n\nLa maison est équipée d'une cuisine aménagée, pensée pour un usage quotidien agréable. Le salon, agrémenté d'une cheminée, invite à se retrouver en famille ou entre amis dans une atmosphère cosy. La climatisation apporte un réel confort en toutes saisons, tandis que le double vitrage, le chauffage individuel au gaz et la bonne isolation participent au bien-être général de la maison. Les rangements intégrés facilitent l'organisation des pièces et renforcent le confort au quotidien.\n\nÀ l'extérieur, le grand jardin d'environ 800 m2 constitue un véritable atout. Ce vaste espace permet de profiter pleinement des beaux jours, d'installer des jeux pour les enfants ou simplement de se détendre au calme. La parcelle  offre une sensation d'espace rare en ville. Un garage et des places de stationnement extérieures complètent l'ensemble, apportant une vraie facilité de stationnement pour plusieurs véhicules. La maison est en excellent état, ce qui permet d'envisager une installation sereine et rapide, sans travaux majeurs à prévoir.\n\nLe quotidien est également facilité par une bonne connexion aux services et à la vie urbaine. L'accès rapide à la nationale N20 permet de rejoindre aisément les axes principaux pour les déplacements professionnels ou personnels, tandis que la présence du tramway à proximité assure une liaison pratique vers le centre d'Orléans et les principaux points d'intérêt de l'agglomération.\n\nÀ environ 200 m, la micro-crèche Les P'tits Petons facilite la garde des tout-petits, complétée par d'autres structures de petite enfance comme Tape à L'Œil ou une assistante maternelle à moins de 600 m. Les familles apprécient également la proximité du collège Étienne Dolet, situé à environ 550 m, qui offre une solution scolaire accessible à pied. Côté transports, l'arrêt Mouillère, à un peu plus de 400 m, propose un arrêt de tramway et plusieurs arrêts de bus, assurant une desserte confortable du quartier. Pour les moments de détente, le Square Jeanne Barret se trouve à environ 450 m, offrant un espace vert de proximité. Enfin, la zone commerciale voisine, avec notamment Gemo, Kiabi et d'autres enseignes d'habillement, permet de faire ses achats du quotidien à quelques centaines de mètres seulement.\n\nCaractéristiques techniques\n\n- Taxe foncière : 2678 € / an\n- DPE : C\n- Mode de chauffage : individuel au gaz,  PAC air/air\n- Mode de distribution de l'eau chaude : chaudière\n\nMentions légales :\n\nLes informations présentées dans cette annonce ont été réunies avec soin par Zefir à partir des éléments disponibles au moment de sa rédaction. Elles sont fournies à titre indicatif et complètent les diagnostics réglementaires obligatoires ainsi que les vérifications techniques et administratives généralement réalisées dans le cadre d'une transaction immobilière. Pour toute information officielle relative aux risques naturels, miniers ou technologiques, il est recommandé de consulter le service Géorisques, qui centralise ces données. Zefir accompagne les acquéreurs tout au long de leur projet avec transparence et rigueur, afin de leur permettre de prendre leurs décisions en toute connaissance de cause. Pour toute question, contactez Zefir au <span class=\"importDescriptionDecorator\" data-type=\"phone\">07 57 91 70 93</span>.",
+  "photos": [
+   "https://photos.ubiflow.net/942352/550395449/photos/1.jpg?INSOON_EB_5512801818_20261214125222",
+   "https://photos.ubiflow.net/942352/550395449/photos/2.jpg?INSOON_EB_5512801818_20261214125222",
+   "https://photos.ubiflow.net/942352/550395449/photos/3.jpg?INSOON_EB_5512801818_20261211002322",
+   "https://photos.ubiflow.net/942352/550395449/photos/4.jpg?INSOON_EB_5512801818_20261013011426",
+   "https://photos.ubiflow.net/942352/550395449/photos/5.jpg?INSOON_EB_5512801818_20261009010914",
+   "https://photos.ubiflow.net/942352/550395449/photos/6.jpg?INSOON_EB_5512801818_20261009010914",
+   "https://photos.ubiflow.net/942352/550395449/photos/7.jpg?INSOON_EB_5512801818_20261009010914",
+   "https://photos.ubiflow.net/942352/550395449/photos/8.jpg?INSOON_EB_5512801818_20260918180903",
+   "https://photos.ubiflow.net/942352/550395449/photos/9.jpg?INSOON_EB_5512801818_20260918180903",
+   "https://photos.ubiflow.net/942352/550395449/photos/10.jpg?INSOON_EB_5512801818_20260918180903",
+   "https://photos.ubiflow.net/942352/550395449/photos/11.jpg?INSOON_EB_5512801818_20260918180903",
+   "https://photos.ubiflow.net/942352/550395449/photos/12.jpg?INSOON_EB_5512801818_20260918180903"
+  ],
+  "vendeur": "mandatary",
+  "type_annonce": "buy",
+  "neuf": false,
+  "garage": true,
+  "piscine": null,
+  "jardin": true,
+  "cave": false,
+  "cheminee": true,
+  "terrasse": null,
+  "publication": "2026-12-24T15:24:07.265Z",
+  "baisse_signalee": false,
+  "lat": 47.879495151615465,
+  "lon": 1.9103384917613073,
+  "bbox": [
+   1.9096687951913285,
+   47.87904599266749,
+   1.9110081883312862,
+   47.87994431056344
+  ],
+  "flou": "disk",
+  "flou_rayon": 50,
+  "premier_vu": "2026-12-24",
+  "vu_le": "2026-12-24",
+  "active": true,
+  "historique": [
+   {
+    "date": "2026-12-24",
+    "prix": 427000
    }
   ]
  }
