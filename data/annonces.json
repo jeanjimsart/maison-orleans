@@ -17356,7 +17356,7 @@
   "dpe": null,
   "dpe_valeur": null,
   "annee": null,
-  "description": "Un 4 pièces de 115 m² arrive en vente à Orléans (45). Seulement sur PAP.",
+  "description": "Vente maison Orléans (45) 115 m² 314.000 EUR (alerte PAP)",
   "photos": [
    "https://cdn.pap.fr/photos/pap/81/db/81dbd718013d3eb93511f948663ea313/8-p5.jpg"
   ],
@@ -23885,10 +23885,7 @@
   "titre": "Maison &agrave; construire &agrave; Orléans (45000)",
   "ville": "Orléans",
   "cp": "45000",
-  "prix": [
-   335000,
-   null
-  ],
+  "prix": 335000,
   "surface": 90,
   "terrain": 732,
   "pieces": 4,
@@ -23930,8 +23927,8 @@
   "flou": "exact",
   "flou_rayon": null,
   "premier_vu": "2026-12-19",
-  "vu_le": "2026-12-24",
-  "active": false,
+  "vu_le": "2026-12-25",
+  "active": true,
   "historique": [
    {
     "date": "2026-12-19",
@@ -23959,10 +23956,11 @@
    },
    {
     "date": "2026-12-24",
-    "prix": [
-     335000,
-     null
-    ]
+    "prix": 335000
+   },
+   {
+    "date": "2026-12-25",
+    "prix": 335000
    }
   ]
  },
