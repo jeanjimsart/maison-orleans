@@ -5597,8 +5597,8 @@
    47.93175736695499
   ],
   "premier_vu": "2026-11-15",
-  "vu_le": "2026-12-26",
-  "active": false,
+  "vu_le": "2026-12-27",
+  "active": true,
   "historique": [
    {
     "date": "2026-11-15",
@@ -6359,13 +6359,13 @@
   "jardin": true,
   "publication": "1970-01-01T00:00:00.000Z",
   "baisse_signalee": false,
-  "lat": 47.922416574558795,
-  "lon": 1.8949919202791226,
+  "lat": 47.90523157455828,
+  "lon": 1.8997827557404923,
   "bbox": [
-   1.8916406876620495,
-   47.92017075367973,
-   1.8983431528961956,
-   47.92466239543786
+   1.896432635896345,
+   47.9029857536881,
+   1.9031328755846395,
+   47.90747739542846
   ],
   "premier_vu": "2026-11-15",
   "vu_le": "2026-12-27",
@@ -23885,7 +23885,10 @@
   "titre": "Maison &agrave; construire &agrave; Orléans (45000)",
   "ville": "Orléans",
   "cp": "45000",
-  "prix": 335000,
+  "prix": [
+   335000,
+   null
+  ],
   "surface": 90,
   "terrain": 732,
   "pieces": 4,
@@ -23973,6 +23976,20 @@
    {
     "date": "2026-12-27",
     "prix": 335000
+   },
+   {
+    "date": "2026-12-27",
+    "prix": [
+     335000,
+     null
+    ]
+   },
+   {
+    "date": "2026-12-27",
+    "prix": [
+     335000,
+     null
+    ]
    }
   ]
  },
@@ -24653,6 +24670,86 @@
    {
     "date": "2026-12-26",
     "prix": 309560
+   }
+  ]
+ },
+ "leboncoin:3335727562": {
+  "source": "leboncoin",
+  "url": "https://www.leboncoin.fr/vi/3335727562.htm",
+  "titre": "Maison 6 pièces 105 m²",
+  "ville": "Traînou",
+  "cp": "45470",
+  "prix": 274310,
+  "surface": 105,
+  "terrain": 1479,
+  "pieces": 6,
+  "chambres": null,
+  "dpe": null,
+  "dpe_valeur": null,
+  "annee": null,
+  "description": "Maison · 6 pièces · 105 m² · Terrain : 1479m² · 2 612 €/m²",
+  "photos": [
+   "https://img.leboncoin.fr/api/v1/lbcpb1/images/85/f0/ca/85f0cacedbc1c4d8c26121d7adc25d4366824d98.jpg?rule=ad-image"
+  ],
+  "vendeur": "agency",
+  "type_annonce": "buy",
+  "neuf": false,
+  "garage": null,
+  "piscine": null,
+  "jardin": null,
+  "publication": null,
+  "baisse_signalee": false,
+  "lat": null,
+  "lon": null,
+  "bbox": null,
+  "flou": null,
+  "premier_vu": "2026-12-27",
+  "vu_le": "2026-12-27",
+  "active": true,
+  "historique": [
+   {
+    "date": "2026-12-27",
+    "prix": 274310
+   }
+  ]
+ },
+ "leboncoin:3335727551": {
+  "source": "leboncoin",
+  "url": "https://www.leboncoin.fr/vi/3335727551.htm",
+  "titre": "Maison 7 pièces 115 m²",
+  "ville": "Châteauneuf-sur-Loire",
+  "cp": "45110",
+  "prix": 330570,
+  "surface": 115,
+  "terrain": 1043,
+  "pieces": 7,
+  "chambres": null,
+  "dpe": null,
+  "dpe_valeur": null,
+  "annee": null,
+  "description": "Maison · 7 pièces · 115 m² · Terrain : 1043m² · 2 875 €/m²",
+  "photos": [
+   "https://img.leboncoin.fr/api/v1/lbcpb1/images/81/56/bc/8156bcb4a9708f840cfc3ef652925f8976529109.jpg?rule=ad-image"
+  ],
+  "vendeur": "agency",
+  "type_annonce": "buy",
+  "neuf": false,
+  "garage": null,
+  "piscine": null,
+  "jardin": null,
+  "publication": null,
+  "baisse_signalee": false,
+  "lat": null,
+  "lon": null,
+  "bbox": null,
+  "flou": null,
+  "premier_vu": "2026-12-27",
+  "vu_le": "2026-12-27",
+  "active": true,
+  "historique": [
+   {
+    "date": "2026-12-27",
+    "prix": 330570
    }
   ]
  }
