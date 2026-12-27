@@ -5598,7 +5598,7 @@
   ],
   "premier_vu": "2026-11-15",
   "vu_le": "2026-12-27",
-  "active": true,
+  "active": false,
   "historique": [
    {
     "date": "2026-11-15",
@@ -23885,10 +23885,7 @@
   "titre": "Maison &agrave; construire &agrave; Orléans (45000)",
   "ville": "Orléans",
   "cp": "45000",
-  "prix": [
-   335000,
-   null
-  ],
+  "prix": 335000,
   "surface": 90,
   "terrain": 732,
   "pieces": 4,
@@ -23979,17 +23976,15 @@
    },
    {
     "date": "2026-12-27",
-    "prix": [
-     335000,
-     null
-    ]
+    "prix": 335000
    },
    {
     "date": "2026-12-27",
-    "prix": [
-     335000,
-     null
-    ]
+    "prix": 335000
+   },
+   {
+    "date": "2026-12-27",
+    "prix": 335000
    }
   ]
  },
@@ -24687,7 +24682,7 @@
   "dpe": null,
   "dpe_valeur": null,
   "annee": null,
-  "description": "Maison · 6 pièces · 105 m² · Terrain : 1479m² · 2 612 €/m²",
+  "description": "Maison · 6 pièces · 105 m² · Terrain : 1479m² (annonce pro, 2 612 €/m²)",
   "photos": [
    "https://img.leboncoin.fr/api/v1/lbcpb1/images/85/f0/ca/85f0cacedbc1c4d8c26121d7adc25d4366824d98.jpg?rule=ad-image"
   ],
@@ -24727,7 +24722,7 @@
   "dpe": null,
   "dpe_valeur": null,
   "annee": null,
-  "description": "Maison · 7 pièces · 115 m² · Terrain : 1043m² · 2 875 €/m²",
+  "description": "Maison · 7 pièces · 115 m² · Terrain : 1043m² (annonce pro, 2 875 €/m²)",
   "photos": [
    "https://img.leboncoin.fr/api/v1/lbcpb1/images/81/56/bc/8156bcb4a9708f840cfc3ef652925f8976529109.jpg?rule=ad-image"
   ],
@@ -24750,6 +24745,66 @@
    {
     "date": "2026-12-27",
     "prix": 330570
+   }
+  ]
+ },
+ "bienici:iad-france-2183162": {
+  "source": "bienici",
+  "url": "https://www.bienici.com/annonce/iad-france-2183162",
+  "titre": "Vente Maison de ville 5 pièces",
+  "ville": "Orléans",
+  "cp": "45100",
+  "prix": 289000,
+  "surface": 110,
+  "terrain": 117,
+  "pieces": 5,
+  "chambres": 3,
+  "dpe": "E",
+  "dpe_valeur": 258,
+  "annee": 1930,
+  "description": "iad France - David BIGOT vous propose: Exclusivité - Orléans sud - Maison de ville rénovée - 3 chambres - Cour privative sans vis-à-vis<br>À la croisée des quartiers Cigogne et Saint-Marceau, cette maison de ville des années 30 (110 m² au sol), rénovée en 2017 sur plans d'architecte, réconcilie le charme de l'ancien et une organisation contemporaine pensée pour la vie de famille.<br>Dès l'entrée, la circulation fluide et les cloisons vitrées laissent circuler la lumière naturelle tout en structurant chaque volume. Le rez-de-chaussée réunit une entrée, un salon doté de rangements intégrés, une cuisine aménagée et équipée avec espace repas, et s'ouvre directement sur une cour privative exposée Ouest, à l'abri des regards, idéale pour prolonger les beaux jours.<br>Les étages offrent une vraie modularité au quotidien :<br>1er étage : un palier facile à investir (bureau, bibliothèque, coin TV, salle de jeux ou aménagement possible en chambre selon vos besoins), une grande chambre parentale de 17 m² avec dressing, une salle de bains et des WC séparés.<br>2e étage : deux chambres supplémentaires et une seconde salle de bains avec WC, parfaites pour préserver l'intimité des enfants ou recevoir.<br>Côté annexes, la cour dessert un garage ainsi que plusieurs petites dépendances, pratiques  pour le stationnement, le stockage ou le bricolage.<br>Côté technique : la maison est équipée de fenêtres PVC double vitrage, de volets roulants et d'un chauffage au gaz de ville au rez-de-chaussée et électrique aux étages.<br>Localisation : écoles (Cigogne), collège Étienne-Dolet, bus, tramway et commerces alimentaires à proximité immédiate.<br>Envolez-vous vers votre futur projet. Contactez-moi vite pour ressentir l'atmosphère de ce cocon chaleureux et lumineux.<br>Honoraires d'agence à la charge du vendeur.<br>La présentation d'une pièce d'identité en cours de validité sera demandée à la visite, conformément à l'article L.561-5 du Code monétaire et financier. Les informations sur les risques auxquels ce bien est exposé, y compris l'obligation légale de débroussaillement, sont disponibles sur le site Géorisques : http://www.georisques.gouv.fr.<br>La présente annonce immobilière a été rédigée sous la responsabilité éditoriale de M David BIGOT mandataire indépendant en immobilier (sans détention de fonds), agent commercial de la SAS I@D France immatriculé au RSAC de ORLEANS sous le numéro 849853874, titulaire de la carte de démarchage immobilier pour le compte de la société I@D France SAS.",
+  "photos": [
+   "https://images.playiad.com/property/broadcast/2026/12/26/01a2b21a5099852a8223dcbbe60af107.jpg",
+   "https://images.playiad.com/property/broadcast/2026/12/26/01a2b21a5358c100492fc700b40e09c4.jpg",
+   "https://images.playiad.com/property/broadcast/2026/12/26/01a2b21a561fb8fbb71149af57d8e0b7.jpg",
+   "https://images.playiad.com/property/broadcast/2026/12/26/01a2b21a5893cb38da873d6d8c53b7d3.jpg",
+   "https://images.playiad.com/property/broadcast/2026/12/26/01a2b21a5b909515391c5a7eccfd6fe9.jpg",
+   "https://images.playiad.com/property/broadcast/2026/12/26/01a2b21a5e61c2d5c702c3eef71db03a.jpg",
+   "https://images.playiad.com/property/broadcast/2026/12/26/01a2b21a60d01cb7ad10197339a609bf.jpg",
+   "https://images.playiad.com/property/broadcast/2026/12/26/01a2b21a63a3f94cc19de1044cdcfec7.jpg",
+   "https://images.playiad.com/property/broadcast/2026/12/26/01a2b21a662f4c8f09141b35270ae9cf.jpg",
+   "https://images.playiad.com/property/broadcast/2026/12/26/01a2b21a68b045c0c602a58c87abc935.jpg",
+   "https://images.playiad.com/property/broadcast/2026/12/26/01a2b21a6b767bb870c35db906a0ff14.jpg",
+   "https://images.playiad.com/property/broadcast/2026/12/26/01a2b21a6e52863366c1012ecdd714ba.jpg"
+  ],
+  "vendeur": "mandatary",
+  "type_annonce": "buy",
+  "neuf": false,
+  "garage": false,
+  "piscine": false,
+  "jardin": true,
+  "cave": false,
+  "cheminee": false,
+  "terrasse": false,
+  "publication": "2026-12-27T13:56:00.886Z",
+  "baisse_signalee": false,
+  "lat": 47.884823347742,
+  "lon": 1.9040778127954163,
+  "bbox": [
+   1.90340804879046,
+   47.88437418879392,
+   1.9047475768003725,
+   47.88527250669008
+  ],
+  "flou": "disk",
+  "flou_rayon": 50,
+  "premier_vu": "2026-12-27",
+  "vu_le": "2026-12-27",
+  "active": true,
+  "historique": [
+   {
+    "date": "2026-12-27",
+    "prix": 289000
    }
   ]
  }
