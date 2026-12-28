@@ -9144,6 +9144,7 @@
   "annee": 1930,
   "description": "iad France - Mona Guillement vous propose: Maison individuelle de 128 m² sur un terrain clos de 250 m².<br>(Vidéo du bien disponible dans l'annonce)<br>Située dans un environnement calme avec un accès rapide à l'avenue des Droits de l'Homme, cette maison familiale allie le charme de l’ancien et le confort moderne. Bonus non négligeable : elle bénéficie d'une excellente performance énergétique (DPE B).<br>Conçue initialement pour convenir parfaitement à l’activité d’une assistante maternelle, elle offre aujourd'hui des volumes fonctionnels et lumineux, parfait pour une famille.<br>Au rez-de-chaussée, un séjour chaleureux avec parquet bois et cheminée, une cuisine séparée entièrement équipée, une belle chambre de 14 m², ainsi qu’une salle d’eau avec douche, WC et aménagements adaptés aux enfants.<br>À l’étage, deux grandes chambres de 17 m² et 23 m², dont une avec salle d’eau, WC et dressing.<br>Le niveau inférieur est actuellement entièrement pensé pour l’espace enfants : une chambre / bureau de 15 m² et une salle de jeux de 24 m². Cet espace modulable peut facilement se transformer en salle de sport, bureau, espace dédié à une activité indépendante ou même en studio autonome.<br>La maison comprend également un sous-sol avec un grand garage de 42 m² et un jardin extérieur clos, idéal pour profiter des beaux jours.<br>Menuiseries neuves, isolation extérieure faite, pompe à chaleur et excellente performance énergétique viennent compléter les prestations de cette maison.<br>Honoraires d'agence à la charge du vendeur.<br>La présentation d'une pièce d'identité en cours de validité sera demandée à la visite, conformément à l'article L.561-5 du Code monétaire et financier. Les informations sur les risques auxquels ce bien est exposé, y compris l'obligation légale de débroussaillement, sont disponibles sur le site Géorisques : http://www.georisques.gouv.fr.<br>La présente annonce immobilière a été rédigée sous la responsabilité éditoriale de Mme Mona Guillement mandataire indépendant en immobilier (sans détention de fonds), agent commercial de la SAS I@D France immatriculé au RSAC de orlean sous le numéro 788753580, titulaire de la carte de démarchage immobilier pour le compte de la société I@D France SAS.",
   "photos": [
+   "https://images.playiad.com/property/broadcast/2026/04/21/019db0a8c840a74063dcdb5800a95da6.jpg",
    "https://images.playiad.com/property/broadcast/2026/04/21/019db0a8c8ee4f485d1157843a323433.jpg",
    "https://images.playiad.com/property/broadcast/2026/04/21/019db0a8c5ca27e9afc56490cc6fd30b.jpg",
    "https://images.playiad.com/property/broadcast/2026/04/21/019db0a8c7626ffc629a366455a8615b.jpg",
@@ -9154,8 +9155,7 @@
    "https://images.playiad.com/property/broadcast/2026/04/21/019db0a8c799fcc055ccd1074409e86e.jpg",
    "https://images.playiad.com/property/broadcast/2026/04/21/019db0a8c769c8a85a4d41d9998e420e.jpg",
    "https://images.playiad.com/property/broadcast/2026/04/21/019db0a8c6e114aa24f76f23d80ad6c1.jpg",
-   "https://images.playiad.com/property/broadcast/2026/04/21/019db0a8c7dce71fa92c099b81f7da40.jpg",
-   "https://images.playiad.com/property/broadcast/2026/04/21/019db0a8c6e784cc3b1494a5e2b5bb57.jpg"
+   "https://images.playiad.com/property/broadcast/2026/04/21/019db0a8c7dce71fa92c099b81f7da40.jpg"
   ],
   "vendeur": "mandatary",
   "type_annonce": "buy",
@@ -23575,7 +23575,7 @@
   "bbox": null,
   "premier_vu": "2026-12-17",
   "vu_le": "2026-12-28",
-  "active": true,
+  "active": false,
   "historique": [
    {
     "date": "2026-12-17",
@@ -23931,7 +23931,7 @@
   "flou_rayon": null,
   "premier_vu": "2026-12-19",
   "vu_le": "2026-12-28",
-  "active": true,
+  "active": false,
   "historique": [
    {
     "date": "2026-12-19",
