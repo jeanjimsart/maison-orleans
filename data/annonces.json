@@ -5597,8 +5597,8 @@
    47.93175736695499
   ],
   "premier_vu": "2026-11-15",
-  "vu_le": "2026-12-27",
-  "active": false,
+  "vu_le": "2026-12-28",
+  "active": true,
   "historique": [
    {
     "date": "2026-11-15",
@@ -24815,6 +24815,82 @@
    {
     "date": "2026-12-27",
     "prix": 289000
+   }
+  ]
+ },
+ "pap:466701180": {
+  "source": "pap",
+  "url": "https://www.pap.fr/annonces/-r466701180",
+  "titre": "Vente maison 6 pièces 146 m² Châteauneuf-sur-Loire",
+  "ville": "Châteauneuf-sur-Loire",
+  "cp": "45110",
+  "prix": 255000,
+  "surface": 146,
+  "terrain": null,
+  "pieces": 6,
+  "chambres": null,
+  "dpe": null,
+  "dpe_valeur": null,
+  "annee": null,
+  "description": "Vente maison Châteauneuf-sur-Loire (45110) 146 m² 255.000 EUR",
+  "photos": [],
+  "vendeur": "particulier",
+  "type_annonce": "buy",
+  "neuf": false,
+  "garage": null,
+  "piscine": null,
+  "jardin": null,
+  "publication": null,
+  "baisse_signalee": false,
+  "lat": null,
+  "lon": null,
+  "bbox": null,
+  "flou": null,
+  "premier_vu": "2026-12-28",
+  "vu_le": "2026-12-28",
+  "active": true,
+  "historique": [
+   {
+    "date": "2026-12-28",
+    "prix": 255000
+   }
+  ]
+ },
+ "pap:466700995": {
+  "source": "pap",
+  "url": "https://www.pap.fr/annonces/-r466700995",
+  "titre": "Vente maison 3 pièces 33 m² La Chapelle-Saint-Mesmin",
+  "ville": "La Chapelle-Saint-Mesmin",
+  "cp": "45380",
+  "prix": 139000,
+  "surface": 33,
+  "terrain": null,
+  "pieces": 3,
+  "chambres": null,
+  "dpe": null,
+  "dpe_valeur": null,
+  "annee": null,
+  "description": "Vente maison La Chapelle-Saint-Mesmin (45380) 33 m² 139.000 EUR",
+  "photos": [],
+  "vendeur": "particulier",
+  "type_annonce": "buy",
+  "neuf": false,
+  "garage": null,
+  "piscine": null,
+  "jardin": null,
+  "publication": null,
+  "baisse_signalee": false,
+  "lat": null,
+  "lon": null,
+  "bbox": null,
+  "flou": null,
+  "premier_vu": "2026-12-28",
+  "vu_le": "2026-12-28",
+  "active": true,
+  "historique": [
+   {
+    "date": "2026-12-28",
+    "prix": 139000
    }
   ]
  }
