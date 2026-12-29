@@ -5598,7 +5598,7 @@
   ],
   "premier_vu": "2026-11-15",
   "vu_le": "2026-12-29",
-  "active": true,
+  "active": false,
   "historique": [
    {
     "date": "2026-11-15",
@@ -23885,10 +23885,7 @@
   "titre": "Maison &agrave; construire &agrave; Orléans (45000)",
   "ville": "Orléans",
   "cp": "45000",
-  "prix": [
-   335000,
-   null
-  ],
+  "prix": 335000,
   "surface": 90,
   "terrain": 732,
   "pieces": 4,
@@ -23930,8 +23927,8 @@
   "flou": "exact",
   "flou_rayon": null,
   "premier_vu": "2026-12-19",
-  "vu_le": "2026-12-28",
-  "active": false,
+  "vu_le": "2026-12-29",
+  "active": true,
   "historique": [
    {
     "date": "2026-12-19",
@@ -23991,10 +23988,7 @@
    },
    {
     "date": "2026-12-28",
-    "prix": [
-     335000,
-     null
-    ]
+    "prix": 335000
    }
   ]
  },
@@ -24821,7 +24815,7 @@
  "pap:466701180": {
   "source": "pap",
   "url": "https://www.pap.fr/annonces/-r466701180",
-  "titre": "Vente maison Châteauneuf-sur-Loire (45110)",
+  "titre": "Vente maison 6 pièces 146 m² Châteauneuf-sur-Loire",
   "ville": "Châteauneuf-sur-Loire",
   "cp": "45110",
   "prix": 255000,
@@ -24832,7 +24826,7 @@
   "dpe": null,
   "dpe_valeur": null,
   "annee": null,
-  "description": "Vente maison Châteauneuf-sur-Loire (45110), 6 pièces, 146 m², 255 000 €",
+  "description": "Vente maison Châteauneuf-sur-Loire (45110) 146 m² 255.000 EUR",
   "photos": [
    "https://cdn.pap.fr/photos/pap/59/73/5973b4d28ec980c8c14e9b9e0708b36b/5-p5.jpg"
   ],
@@ -24861,7 +24855,7 @@
  "pap:466700995": {
   "source": "pap",
   "url": "https://www.pap.fr/annonces/-r466700995",
-  "titre": "Vente maison La Chapelle-Saint-Mesmin (45380)",
+  "titre": "Vente maison 3 pièces 33 m² La Chapelle-Saint-Mesmin",
   "ville": "La Chapelle-Saint-Mesmin",
   "cp": "45380",
   "prix": 139000,
@@ -24872,7 +24866,7 @@
   "dpe": null,
   "dpe_valeur": null,
   "annee": null,
-  "description": "Vente maison La Chapelle-Saint-Mesmin (45380), 3 pièces, 33 m², 139 000 €",
+  "description": "Vente maison La Chapelle-Saint-Mesmin (45380) 33 m² 139.000 EUR",
   "photos": [
    "https://cdn.pap.fr/photos/pap/a1/e9/a1e9a5ce5f764f39f2e2862b5068e3c6/a-p5.jpg"
   ],
