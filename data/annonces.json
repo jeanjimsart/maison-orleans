@@ -23928,7 +23928,7 @@
   "flou_rayon": null,
   "premier_vu": "2026-12-19",
   "vu_le": "2026-12-30",
-  "active": true,
+  "active": false,
   "historique": [
    {
     "date": "2026-12-19",
@@ -24932,6 +24932,66 @@
    {
     "date": "2026-12-29",
     "prix": 239200
+   }
+  ]
+ },
+ "bienici:iad-france-2185822": {
+  "source": "bienici",
+  "url": "https://www.bienici.com/annonce/iad-france-2185822",
+  "titre": "Vente Maison de ville 7 pièces",
+  "ville": "Orléans",
+  "cp": "45000",
+  "prix": 319900,
+  "surface": 143,
+  "terrain": 415,
+  "pieces": 7,
+  "chambres": 3,
+  "dpe": "E",
+  "dpe_valeur": 262,
+  "annee": 1910,
+  "description": "iad France - Guillaume Terrier vous propose: Orléans : maison 143 m², suite parentale, jardin clos et garage 24 m²<br>Tout vivre au même niveau, en pleine ville, avec un jardin et un garage. À Orléans, il faut souvent choisir. Ici, non.<br>Derrière la façade de cette maison de ville de 1910, agrandie en 2002, on découvre un séjour de 32 m² avec poêle à bois, ouvert sur le jardin par une grande baie vitrée. Une arche mène à la salle à manger, puis à la cuisine équipée avec îlot et accès direct vers l'extérieur.<br>Les trois chambres sont de plain-pied, dont une suite parentale avec dressing et salle d'eau. Une salle de bains complète l'ensemble. À l'étage, le grenier isolé et chauffé peut devenir bureau, salle de jeux ou chambre d'amis.<br>Dehors, une terrasse et un jardin clos, arboré, sans vis-à-vis. Un garage de 24 m² et une cave pour le côté pratique.<br>Besoin de plus grand demain ? Extension côté terrasse, rehausse du grenier ou étage au-dessus du garage sont envisageables, sous réserve de l'accord du service urbanisme et d'une étude de structure. Dossier avec vues 3D sur demande.<br>Localisation et accès<br>Parc Pasteur : ≈ 0,7 km<br>Gare d'Orléans : ≈ 1,8 km<br>Centre-ville (place du Martroi) : ≈ 1,7 km<br>Tramway ligne B et écoles : accessibles à pied<br>Visite possible rapidement, contactez-moi pour caler un créneau.<br>Honoraires d'agence à la charge du vendeur.<br>La présentation d'une pièce d'identité en cours de validité sera demandée à la visite, conformément à l'article L.561-5 du Code monétaire et financier. Les informations sur les risques auxquels ce bien est exposé, y compris l'obligation légale de débroussaillement, sont disponibles sur le site Géorisques : http://www.georisques.gouv.fr.<br>La présente annonce immobilière a été rédigée sous la responsabilité éditoriale de M Guillaume Terrier mandataire indépendant en immobilier (sans détention de fonds), agent commercial de la SAS I@D France immatriculé au RSAC de ORLEANS sous le numéro 927445122, titulaire de la carte de démarchage immobilier pour le compte de la société I@D France SAS.",
+  "photos": [
+   "https://images.playiad.com/property/broadcast/2025/09/29/0199970fee02f56fb37e66cb45da57d7.jpg",
+   "https://images.playiad.com/property/broadcast/2025/09/29/0199970fed416e30d377f8fc0da6088a.jpg",
+   "https://images.playiad.com/property/broadcast/2025/09/29/0199970feb4e598034173708f9697147.jpg",
+   "https://images.playiad.com/property/broadcast/2025/09/29/0199970fee03b41bb9a8fc5e2119003d.jpg",
+   "https://images.playiad.com/property/broadcast/2025/09/29/0199970fea23fb86d7de876476337e7f.jpg",
+   "https://images.playiad.com/property/broadcast/2026/06/01/019e84fcd0de7bc9dfc4eedefd0ffa1d.jpg",
+   "https://images.playiad.com/property/broadcast/2025/09/29/0199970fea5235925532383da4bf9488.jpg",
+   "https://images.playiad.com/property/broadcast/2026/06/01/019e84fcd0d74e987540a3c0ad1ae4c5.jpg",
+   "https://images.playiad.com/property/broadcast/2025/09/29/0199970fedd574c43d32883e6c8309c9.jpg",
+   "https://images.playiad.com/property/broadcast/2026/06/01/019e84fcd0eb230111f8be875a33027c.jpg",
+   "https://images.playiad.com/property/broadcast/2026/06/01/019e84fcd0d6ac440ee1c3a6e5f5e136.jpg",
+   "https://images.playiad.com/property/broadcast/2025/09/29/0199970fed35b125be0c060281813226.jpg"
+  ],
+  "vendeur": "mandatary",
+  "type_annonce": "buy",
+  "neuf": false,
+  "garage": true,
+  "piscine": false,
+  "jardin": true,
+  "cave": true,
+  "cheminee": false,
+  "terrasse": true,
+  "publication": "2026-12-30T10:58:05.183Z",
+  "baisse_signalee": false,
+  "lat": 47.9135772092573,
+  "lon": 1.9215907262817669,
+  "bbox": [
+   1.9182401657913182,
+   47.91133138838358,
+   1.9249412867722155,
+   47.915823030131016
+  ],
+  "flou": "disk",
+  "flou_rayon": 250,
+  "premier_vu": "2026-12-30",
+  "vu_le": "2026-12-30",
+  "active": true,
+  "historique": [
+   {
+    "date": "2026-12-30",
+    "prix": 319900
    }
   ]
  }
