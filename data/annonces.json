@@ -23928,7 +23928,7 @@
   "flou_rayon": null,
   "premier_vu": "2026-12-19",
   "vu_le": "2026-12-31",
-  "active": false,
+  "active": true,
   "historique": [
    {
     "date": "2026-12-19",
@@ -24001,6 +24001,20 @@
    {
     "date": "2026-12-31",
     "prix": 335000
+   },
+   {
+    "date": "2026-12-31",
+    "prix": [
+     335000,
+     null
+    ]
+   },
+   {
+    "date": "2026-12-31",
+    "prix": [
+     335000,
+     null
+    ]
    }
   ]
  },
@@ -24575,8 +24589,8 @@
   "flou": "disk",
   "flou_rayon": 125,
   "premier_vu": "2026-12-24",
-  "vu_le": "2026-12-30",
-  "active": false,
+  "vu_le": "2026-12-31",
+  "active": true,
   "historique": [
    {
     "date": "2026-12-24",
