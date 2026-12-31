@@ -5598,7 +5598,7 @@
   ],
   "premier_vu": "2026-11-15",
   "vu_le": "2026-12-31",
-  "active": true,
+  "active": false,
   "historique": [
    {
     "date": "2026-11-15",
@@ -23928,7 +23928,7 @@
   "flou_rayon": null,
   "premier_vu": "2026-12-19",
   "vu_le": "2026-12-31",
-  "active": true,
+  "active": false,
   "historique": [
    {
     "date": "2026-12-19",
