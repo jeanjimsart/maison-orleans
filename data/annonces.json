@@ -20301,8 +20301,8 @@
  },
  "pap:465403230": {
   "source": "pap",
-  "url": "https://www.pap.fr/annonces/-r465403230?a=63594308",
-  "titre": "Maison 5 pièces 110 m² à Saint-Jean-de-la-Ruelle",
+  "url": "https://www.pap.fr/annonces/-r465403230",
+  "titre": "Vente maison Saint-Jean-de-la-Ruelle 110 m²",
   "ville": "Saint-Jean-de-la-Ruelle",
   "cp": "45140",
   "prix": 212000,
@@ -20313,7 +20313,7 @@
   "dpe": null,
   "dpe_valeur": null,
   "annee": null,
-  "description": "Vente maison Saint-Jean-de-la-Ruelle (45140), 110 m², 212.000 EUR",
+  "description": "Vente maison Saint-Jean-de-la-Ruelle (45140), 110 m², 5 pièces, 212.000 EUR (alerte e-mail PAP)",
   "photos": [
    "https://cdn.pap.fr/photos/pap/06/31/06314713585b8275533bc4d1fc782bb7/0-p5.jpg"
   ],
@@ -24008,6 +24008,10 @@
    },
    {
     "date": "2026-12-31",
+    "prix": 335000
+   },
+   {
+    "date": "2027-01-01",
     "prix": 335000
    },
    {
