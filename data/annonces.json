@@ -5602,7 +5602,7 @@
   ],
   "premier_vu": "2026-11-15",
   "vu_le": "2027-01-02",
-  "active": true,
+  "active": false,
   "historique": [
    {
     "date": "2026-11-15",
@@ -10047,17 +10047,17 @@
   "description": "Florence d'Arthurimmo Beaugency vous propose un bien rare dans le secteur. Charmante maison de famille, au calme tout en étant au coeur de la ville ! Vous serez accueillis par une entrée spacieuse rénovée en février 2026, avec de grands rangements. La salle à manger (repeinte en février 2026 également) et le salon/séjour adjacent offre un espace de vie convivial où vous pourrez profiter de moments chaleureux auprès de l'insert. La cuisine est récente, fonctionnelle et entièrement équipée. Possible de l'ouvrir sur la salle à manger. La maison dispose de deux chambres confortables au rez-de-chaussée, accompagnées d'une salle de bains avec douche et baignoire et d'un WC séparé. Une arrière cuisine de 10 m2 et une buanderie de 11 m2 terminent la visite de ce niveau. \n\nÀ l'étage, une mezzanine de 11 m2 vous accueille, menant à deux chambres ou une chambre et un dressing-bureau. Le grenier offre des possibilités d'aménagement supplémentaires selon vos besoins : chambres, salle de bains... Vous trouverez également une cave, et très rare sur le secteur : un garage spacieux pour deux véhicules. Possibilité de garer deux autres voitures devant les garages dans la venelle. Jardin équipé d'un abri faisant office de cuisine d'été. \n\nDe nombreux travaux ont été effectués, factures à l'appui (ravalement des façades en mai 2026, chaudière à pellets avec silo 5 tonnes, store banne, cuisine, installations des velux, travaux pour le tout à l'égout, isolation, peintures volets...). \n\nTransports en communs, commerces, tout est sur place ! Lignes bus n°2 direction St jean de Braye, n°3 direction Belneuf et n°43 direction gare d'Orléans à proximité. Gare d'Orléans 11 mn en voiture, 4 mn en bus ou 23 mn à pied. Ligne Tram B \"Beaumonts\" à 5 mn.\n\nÉcole maternelle Louise Michel (150 m), École élémentaire Louis Guilloux (500 m), École maternelle Claude Lerude (700 m), Collège Denis Diderot (1,3 km), Lycée Benjamin Franklin (2 km) et Lycée Pothier (2,2 km). L’ensemble des établissements est facilement accessible à pied, à vélo ou en transports en commun.\n\nPour plus d'informations et pour planifier une visite, contacter Florence.",
   "photos": [
    "https://media.apimo.pro/cache/473df1fcca0fa1f91eb0079fd407b146_07d6b07757_1920-original.jpg",
-   "https://media.apimo.pro/cache/07c667ae00208dd2ef05eecf81b4ad95_cc4e53334e_1920-original.jpg",
+   "https://media.apimo.pro/cache/07c667ae00208dd2ef05eecf81b4ad95_5b1854ea3e_1920-original.jpg",
    "https://media.apimo.pro/cache/0b8ef622960d0057de41d5f888d50736_c12d123017_1920-original.jpg",
    "https://media.apimo.pro/cache/4a4a270f27c524f60b6645bf60ab09d1_7351f3f6d8_1920-original.jpg",
-   "https://media.apimo.pro/cache/d462d41aaaf5bb7d9c17c399c74800c9_d8e00da290_1920-original.jpg",
-   "https://media.apimo.pro/cache/89f0ce33ee0f7c7a4af2e6526aab9cc5_fcf3552437_1920-original.jpg",
-   "https://media.apimo.pro/cache/819f96245f04f7850566c5aa7e6cf557_919ccb40af_1448-original.jpg",
-   "https://media.apimo.pro/cache/0defdfa9cafa4f1e64217ba02f910691_fe804a1590_1920-original.jpg",
-   "https://media.apimo.pro/cache/d37bfdb569539df2aea301e18242f61a_70e2288d83_1920-original.jpg",
-   "https://media.apimo.pro/cache/c3402f68d18ecb5dd51a2191a976ceb9_4ec58fcc70_1920-original.jpg",
-   "https://media.apimo.pro/cache/be347b7ec568d61b1f22920cbe3c4575_3e9bcdf490_1440-original.jpg",
-   "https://media.apimo.pro/cache/3b6326ddbda7bacfdb18bef1c484ca0b_0bb7795bb5_1920-original.jpg"
+   "https://media.apimo.pro/cache/d462d41aaaf5bb7d9c17c399c74800c9_c8bb2181ac_1920-original.jpg",
+   "https://media.apimo.pro/cache/89f0ce33ee0f7c7a4af2e6526aab9cc5_263dffcf33_1920-original.jpg",
+   "https://media.apimo.pro/cache/819f96245f04f7850566c5aa7e6cf557_e324eab072_1448-original.jpg",
+   "https://media.apimo.pro/cache/0defdfa9cafa4f1e64217ba02f910691_6914795252_1920-original.jpg",
+   "https://media.apimo.pro/cache/d37bfdb569539df2aea301e18242f61a_d404d961f5_1920-original.jpg",
+   "https://media.apimo.pro/cache/c3402f68d18ecb5dd51a2191a976ceb9_941aca32ec_1920-original.jpg",
+   "https://media.apimo.pro/cache/be347b7ec568d61b1f22920cbe3c4575_9254d805db_1440-original.jpg",
+   "https://media.apimo.pro/cache/3b6326ddbda7bacfdb18bef1c484ca0b_ea58098429_1920-original.jpg"
   ],
   "vendeur": "agency",
   "type_annonce": "buy",
@@ -10076,8 +10076,8 @@
    47.90975077932089
   ],
   "premier_vu": "2026-11-15",
-  "vu_le": "2026-12-11",
-  "active": false,
+  "vu_le": "2027-01-02",
+  "active": true,
   "historique": [
    {
     "date": "2026-11-15",
@@ -15383,7 +15383,7 @@
   "cheminee": null,
   "terrasse": null,
   "publication": "2026-11-15T11:32:41.326Z",
-  "baisse_signalee": true,
+  "baisse_signalee": false,
   "lat": 47.85407,
   "lon": 2.12799,
   "bbox": [
@@ -21394,7 +21394,7 @@
   "cheminee": true,
   "terrasse": null,
   "publication": "1970-01-01T00:00:00.000Z",
-  "baisse_signalee": true,
+  "baisse_signalee": false,
   "lat": 47.865082127256,
   "lon": 2.2076234108035666,
   "bbox": [
@@ -24033,6 +24033,14 @@
    {
     "date": "2027-01-02",
     "prix": 335000
+   },
+   {
+    "date": "2027-01-02",
+    "prix": 335000
+   },
+   {
+    "date": "2027-01-02",
+    "prix": 335000
    }
   ]
  },
@@ -25490,6 +25498,86 @@
    {
     "date": "2027-01-01",
     "prix": 378000
+   }
+  ]
+ },
+ "leboncoin:3338941208": {
+  "source": "leboncoin",
+  "url": "https://www.leboncoin.fr/vi/3338941208.htm",
+  "titre": "Maison 6 pièces 110 m²",
+  "ville": "Châteauneuf-sur-Loire",
+  "cp": "45110",
+  "prix": 357090,
+  "surface": 110,
+  "terrain": 1043,
+  "pieces": 6,
+  "chambres": null,
+  "dpe": null,
+  "dpe_valeur": null,
+  "annee": null,
+  "description": "Maison · 6 pièces · 110 m² · Terrain : 1043m² · 3 246 €/m² · Pro",
+  "photos": [
+   "https://img.leboncoin.fr/api/v1/lbcpb1/images/c9/43/72/c94372d2298ee09c3f11187d9a80fd09d6526798.jpg?rule=ad-image"
+  ],
+  "vendeur": "agency",
+  "type_annonce": "buy",
+  "neuf": false,
+  "garage": null,
+  "piscine": null,
+  "jardin": null,
+  "publication": null,
+  "baisse_signalee": false,
+  "lat": null,
+  "lon": null,
+  "bbox": null,
+  "flou": null,
+  "premier_vu": "2027-01-02",
+  "vu_le": "2027-01-02",
+  "active": true,
+  "historique": [
+   {
+    "date": "2027-01-02",
+    "prix": 357090
+   }
+  ]
+ },
+ "leboncoin:3303886091": {
+  "source": "leboncoin",
+  "url": "https://www.leboncoin.fr/vi/3303886091.htm",
+  "titre": "Maison 4 pièces 107 m²",
+  "ville": "Traînou",
+  "cp": "45470",
+  "prix": 266500,
+  "surface": 107,
+  "terrain": null,
+  "pieces": 4,
+  "chambres": null,
+  "dpe": null,
+  "dpe_valeur": null,
+  "annee": null,
+  "description": "Maison · 4 pièces · 107 m² · 2 491 €/m² · Pro",
+  "photos": [
+   "https://img.leboncoin.fr/api/v1/lbcpb1/images/0c/10/03/0c10032f3acd3cbd4eedc685f02e674462600153.jpg?rule=ad-image"
+  ],
+  "vendeur": "agency",
+  "type_annonce": "buy",
+  "neuf": false,
+  "garage": null,
+  "piscine": null,
+  "jardin": null,
+  "publication": null,
+  "baisse_signalee": false,
+  "lat": null,
+  "lon": null,
+  "bbox": null,
+  "flou": null,
+  "premier_vu": "2027-01-02",
+  "vu_le": "2027-01-02",
+  "active": true,
+  "historique": [
+   {
+    "date": "2027-01-02",
+    "prix": 266500
    }
   ]
  }
